@@ -1,876 +1,460 @@
 <!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>把資歷變資產工作坊</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Ginger 林逸蓁《把資歷變資產》一日實戰工作坊：NLP 內外對齊指南＋S.C.A.N. 90 日行動計畫。">
-<script src="https://cdn.tailwindcss.com/3.4.17"></script>
-<script>
-  tailwind.config = {
-    theme: {
-      extend: {
-        colors: {
-          ink: '#0B0F19', ink2: '#111827', amber: { DEFAULT: '#F59E0B' }, gold: '#D4AF37', cream: '#F5EEDC', mute: '#9AA3B5'
-        },
-        fontFamily: {
-          serif: ['"Microsoft JhengHei"', '"微軟正黑體"', '"PingFang TC"', '"Heiti TC"', 'sans-serif'],
-          sans: ['"Microsoft JhengHei"', '"微軟正黑體"', '"PingFang TC"', '"Heiti TC"', 'sans-serif'],
-          num: ['"Microsoft JhengHei"', '"微軟正黑體"', '"PingFang TC"', 'sans-serif']
-        }
-      }
-    }
-  }
-</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>把資歷變資產工作坊｜Ginger 林逸蓁</title>
+<meta name="description" content="企業在最好的時候布局第二價值曲線，個人職涯也是。《把資歷變資產》作者 Ginger 林逸蓁，1/16（六）限額一日實戰工作坊。">
+<meta property="og:title" content="把資歷變資產工作坊｜第二價值曲線">
+<meta property="og:description" content="企業在最好的時候布局第二價值曲線，個人職涯也是。1/16（六）限額一日實戰。">
+<meta property="og:image" content="https://workshop.elites888.com/ws-talk2.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  /* Layout: a dark boardroom ledger — gold hairlines, glass panels, numbers set like an annual report */
-  :root {
-    --ink: #0B0F19; --ink-2: #111827; --gold: #D4AF37; --amber: #F59E0B;
-    --cream: #F5EEDC; --mute: #9AA3B5; --line: rgba(212,175,55,.22);
-    color-scheme: dark;
-  }
-  html { scroll-behavior: smooth; }
-  body { background: var(--ink); color: var(--cream); font-family: "Microsoft JhengHei","微軟正黑體","PingFang TC","Heiti TC",sans-serif; font-size: 16px; line-height: 1.75; letter-spacing: .02em; -webkit-font-smoothing: antialiased; }
-  .gutter { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
-  h1,h2,h3 { text-wrap: balance; }
-  .glass { background: linear-gradient(160deg, rgba(255,255,255,.06), rgba(255,255,255,.02)); border: 1px solid rgba(255,255,255,.08); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-  .glass-gold { background: linear-gradient(160deg, rgba(212,175,55,.12), rgba(245,158,11,.03)); border: 1px solid rgba(212,175,55,.45); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
-  .gold-text { background: linear-gradient(100deg, #F7E7A6 0%, #D4AF37 45%, #F59E0B 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .eyebrow { font-size: .75rem; letter-spacing: .32em; text-transform: uppercase; color: var(--gold); }
-  .hair { height: 1px; background: linear-gradient(90deg, transparent, var(--line), transparent); }
-  .num { font-family: "Microsoft JhengHei","微軟正黑體","PingFang TC",sans-serif; font-variant-numeric: tabular-nums lining-nums; }
-  .tabnum { font-variant-numeric: tabular-nums; }
-  .btn-gold { background: linear-gradient(100deg, #E9C766, #D4AF37 45%, #F59E0B); color: #1A1305; font-weight: 700; letter-spacing: .08em; box-shadow: 0 10px 30px -10px rgba(245,158,11,.55); transition: transform .2s, box-shadow .2s; }
-  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 16px 40px -12px rgba(245,158,11,.75); }
-  .btn-ghost { border: 1px solid rgba(212,175,55,.5); color: var(--cream); letter-spacing: .08em; transition: background .2s, border-color .2s; }
-  .btn-ghost:hover { background: rgba(212,175,55,.1); border-color: var(--gold); }
-  a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 6px; }
-
-  /* Ambient glow */
-  .aura { position: absolute; border-radius: 9999px; filter: blur(90px); pointer-events: none; }
-
-  /* Range sliders */
-  input[type=range] { -webkit-appearance: none; appearance: none; width: 100%; height: 6px; border-radius: 999px; background: linear-gradient(90deg, var(--gold) var(--p,50%), rgba(255,255,255,.12) var(--p,50%)); outline: none; }
-  input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #FFF3C4, #D4AF37 55%, #A67C00); border: 2px solid #0B0F19; box-shadow: 0 0 0 3px rgba(212,175,55,.35), 0 4px 12px rgba(0,0,0,.5); cursor: pointer; }
-  input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border-radius: 50%; background: #D4AF37; border: 2px solid #0B0F19; box-shadow: 0 0 0 3px rgba(212,175,55,.35); cursor: pointer; }
-  .numfield { background: rgba(0,0,0,.35); border: 1px solid rgba(212,175,55,.3); color: var(--cream); border-radius: 10px; padding: .35rem .6rem; width: 6.5rem; text-align: right; font-variant-numeric: tabular-nums; }
-
-  /* Book cover (transparent 3D mockup) */
-  .book img { display: block; width: 100%; height: auto; max-width: 100%; filter: drop-shadow(0 30px 40px rgba(0,0,0,.65)) drop-shadow(0 0 50px rgba(212,175,55,.28)); }
-
-  /* Photo frame */
-  .frame { position: relative; border-radius: 28px; padding: 3px; background: linear-gradient(150deg, #F7E7A6, #D4AF37 40%, rgba(212,175,55,.15) 70%, #F59E0B); box-shadow: 0 0 60px -10px rgba(212,175,55,.55), 0 0 120px -30px rgba(245,158,11,.45); }
-  .frame img { display: block; border-radius: 25px; width: 100%; aspect-ratio: 4/5; object-fit: cover; object-position: center 22%; max-width: 100%; }
-
-  .pulse { animation: pulse 2.6s ease-in-out infinite; }
-  @keyframes pulse { 0%,100% { text-shadow: 0 0 24px rgba(245,158,11,.35); } 50% { text-shadow: 0 0 48px rgba(245,158,11,.7); } }
-  .bump { animation: bump .35s ease; }
-  @keyframes bump { 0% { transform: scale(1); } 40% { transform: scale(1.035); } 100% { transform: scale(1); } }
-
-  details > summary { list-style: none; cursor: pointer; }
-  details > summary::-webkit-details-marker { display: none; }
-  details[open] .chev { transform: rotate(180deg); }
-  .chev { transition: transform .25s; }
-
-  .timeline-row { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; }
-  @media (max-width: 480px) { .timeline-row { grid-template-columns: 4.5rem 1fr; gap: .75rem; } }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .pulse, .bump { animation: none !important; }
-    .btn-gold, .btn-ghost { transition: none; }
-  }
+:root{color-scheme:dark;--bg:#0b0b0b;--bg2:#141310;--ink:#f5f1e6;--mute:#a8a396;--gold:#d4af37;--gold2:#f0cf6a;--line:#3a352a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 'Noto Sans TC','Microsoft JhengHei',sans-serif;overflow-x:clip}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+h1,h2,h3{font-family:'Noto Serif TC',serif;margin:0;line-height:1.35;font-weight:700}
+h2{font-size:clamp(23px,5.2vw,32px);text-align:center;line-height:1.5}
+.k{display:inline-block}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.alt{background:var(--bg2)}
+.g{color:var(--gold)}
+.mute{color:var(--mute)}
+.sub{text-align:center;color:var(--mute);font-size:16px;margin-top:12px}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;border:1.5px solid var(--gold);color:var(--gold);text-decoration:none;font-weight:500;font-size:16px;min-height:44px;background:none;font-family:inherit;cursor:pointer}
+.btn.fill{background:var(--gold);color:#0b0b0b}
+.btn:focus-visible,button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:44px 20px 0}
+img{max-width:100%;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
-
 </head>
 <body>
-<div class="relative overflow-x-hidden">
+<div id="promoBanner" class="banner" hidden><span id="promoBannerText"></span> <a href="#plan">查看方案</a></div>
+<style>.banner{background:#2a2312;border-bottom:1px solid var(--line);text-align:center;font-size:14px;padding:10px 16px}.banner a{color:var(--gold);white-space:nowrap}</style>
 
-  <!-- ============ HEADER ============ -->
-  <header class="sticky z-40 gutter border-b border-white/5 bg-[#0B0F19]/80 backdrop-blur-md" style="top: env(safe-area-inset-top, 0px);">
-    <div class="max-w-6xl mx-auto flex items-center justify-between py-3 gap-4">
-      <a href="#top" class="flex items-center gap-3 min-w-0">
-        <span class="w-9 h-9 shrink-0 rounded-full grid place-items-center border border-[#D4AF37]/60 text-[#D4AF37] font-serif font-bold">資</span>
-        <span class="leading-tight min-w-0">
-          <span class="block font-serif font-bold tracking-wider text-[15px] truncate">把資歷變資產</span>
-          <span class="block text-[11px] text-[#9AA3B5] tracking-[.2em] truncate">GINGER 林逸蓁 ・ 一日實戰工作坊</span>
-        </span>
-      </a>
-      <nav class="hidden md:flex items-center gap-7 text-sm text-[#9AA3B5]">
-        <a href="#calculator" class="hover:text-[#F5EEDC]">拖延代價</a>
-        <a href="#value" class="hover:text-[#F5EEDC]">核心成果</a>
-        <a href="#coach" class="hover:text-[#F5EEDC]">工作坊引導師</a>
-        <a href="#voices" class="hover:text-[#F5EEDC]">學員分享</a>
-        <a href="#faq" class="hover:text-[#F5EEDC]">常見問題</a>
-      </nav>
-      <a href="#plans" class="btn-gold rounded-full px-4 py-2 text-sm shrink-0">選購方案</a>
-    </div>
-  </header>
+<!-- 第一區 首屏 -->
+<style>
+.hero{min-height:92vh;display:flex;align-items:center;text-align:center;padding:64px 0;background:radial-gradient(ellipse at 50% 20%,#2a2312 0%,#0b0b0b 65%)}
+.hero h1{font-size:clamp(30px,7vw,50px);line-height:1.4}
+.hero .lead{margin:28px auto 0;max-width:560px;font-size:17px}
+.hero .meta{margin-top:28px;color:var(--mute);font-size:14px}
+</style>
+<header class="hero">
+<div class="wrap">
+<h1><span class="k">企業在最好的時候</span><span class="k">布局<span class="g">第二價值曲線</span>，</span><br><span class="k">個人職涯也是。</span></h1>
+<p class="lead"><span class="k">日本味之素在調味料本業最穩的時候，</span><span class="k">把胺基酸研究延伸成半導體材料 ABF，</span><span class="k">如今貢獻集團約三成營業利益。</span><br><span class="k">它沒有從零開始，</span><span class="k">而是從原本的專長延伸。</span></p>
+<p class="meta"><span class="k">《把資歷變資產》作者 Ginger 林逸蓁</span>｜<span class="k">1/16（六）</span>｜<span class="k">松江南京站</span>｜<span class="k">限額一日實戰</span></p>
+<div class="cta"><a class="btn fill" href="#stage">看看你正在哪一個職涯階段</a></div>
+</div>
+</header>
 
-  <div id="promoBanner" class="hidden gutter bg-gradient-to-r from-[#D4AF37]/20 via-[#F59E0B]/15 to-[#D4AF37]/20 border-b border-[#D4AF37]/30">
-    <div class="max-w-6xl mx-auto py-2.5 text-center text-sm text-[#F5EEDC]"><span id="promoBannerText"></span> <a href="#plans" class="underline decoration-[#D4AF37] underline-offset-4 whitespace-nowrap">查看方案</a></div>
-  </div>
-
-  <!-- ============ HERO ============ -->
-  <section id="top" class="relative gutter pt-14 pb-20 md:pt-24 md:pb-28">
-    <div class="aura w-[520px] h-[520px] bg-[#F59E0B]/15 -top-40 -right-40"></div>
-    <div class="aura w-[420px] h-[420px] bg-[#D4AF37]/10 top-60 -left-40"></div>
-
-    <div class="relative max-w-6xl mx-auto grid lg:grid-cols-[1.25fr_.75fr] gap-x-16 gap-y-8 lg:gap-y-0 items-start">
-      <div class="min-w-0 lg:col-start-1 lg:row-start-1">
-        <h1 class="font-serif font-black text-[1.55rem] min-[400px]:text-[1.75rem] leading-[1.4] sm:text-5xl sm:leading-[1.3] lg:text-[3.4rem] tracking-wide">
-          <span class="inline-block whitespace-nowrap">做了這麼多年，</span><br><span class="inline-block whitespace-nowrap">你累積的是<span class="text-[#9AA3B5]">資歷</span>，</span><span class="inline-block whitespace-nowrap">還是<span class="gold-text">資產</span>？</span>
-        </h1>
-        <p class="mt-7 text-[17px] sm:text-lg text-[#C9CFDA] max-w-[38em] leading-[1.9]">如果連「你的強項是什麼」都很難一句話說清楚，<span class="inline-block whitespace-nowrap">這些年的經驗，</span><span class="inline-block whitespace-nowrap">可能還停在資歷。</span></p>
-        <p class="eyebrow mt-6 leading-relaxed"><span class="inline-block whitespace-nowrap">《把資歷變資產》作者親授</span><span class="hidden sm:inline"> ・ </span><br class="sm:hidden"><span class="inline-block whitespace-nowrap">1/16(六) 一日實戰</span></p>
-      </div>
-
-      <!-- Hero book cover -->
-      <div class="relative max-w-[240px] sm:max-w-[340px] lg:max-w-[400px] w-full mx-auto lg:mx-0 lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:-mt-6">
-        <div class="book">
-          <img src="book-cover.png" width="616" height="900" alt="《把資歷變資產》新書封面" loading="eager">
-        </div>
-      </div>
-
-      <div class="min-w-0 lg:col-start-1 lg:row-start-2 lg:mt-5">
-        <p class="text-[17px] sm:text-lg text-[#C9CFDA] max-w-[38em] leading-[1.9]">
-          用一天，找出你的<strong class="text-[#F5EEDC]">差異化定位</strong>，具象化你的價值，帶著 <strong class="text-[#F5EEDC]">30／60／90 天行動計畫</strong>回去。
-        </p>
-
-        <div class="mt-9 flex flex-col sm:flex-row gap-3">
-          <a href="#plans" class="btn-gold rounded-full px-7 py-4 text-center inline-flex items-center justify-center gap-2">
-            <i data-lucide="shopping-bag" class="w-5 h-5"></i>立即前往方案選購
-          </a>
-          <a href="#calculator" class="btn-ghost rounded-full px-7 py-4 text-center inline-flex items-center justify-center gap-2">
-            <i data-lucide="calculator" class="w-5 h-5 text-[#D4AF37]"></i>我需要再想想
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Trust stats -->
-    <div class="relative max-w-6xl mx-auto mt-20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      <div class="glass rounded-2xl p-5 flex gap-4 items-start">
-        <i data-lucide="clock-3" class="w-6 h-6 text-[#D4AF37] shrink-0 mt-1"></i>
-        <div class="min-w-0"><p class="text-xs tracking-[.2em] text-[#9AA3B5]">開課日期</p><p class="font-bold mt-1 tabnum">1/16(六)</p><p class="text-sm text-[#9AA3B5] tabnum">09:00 – 17:00 ・ 一日實戰</p></div>
-      </div>
-      <div class="glass rounded-2xl p-5 flex gap-4 items-start">
-        <i data-lucide="users" class="w-6 h-6 text-[#D4AF37] shrink-0 mt-1"></i>
-        <div class="min-w-0"><p class="text-xs tracking-[.2em] text-[#9AA3B5]">限額席次</p><p class="font-bold mt-1">小班制</p><p class="text-sm text-[#9AA3B5]">名額有限，精緻實戰</p></div>
-      </div>
-      <a href="#outcomes" class="glass rounded-2xl p-5 flex gap-4 items-start hover:border-[#D4AF37]/60 transition-colors">
-        <i data-lucide="map" class="w-6 h-6 text-[#D4AF37] shrink-0 mt-1"></i>
-        <div class="min-w-0"><p class="text-xs tracking-[.2em] text-[#9AA3B5]">一天之後</p><p class="font-bold mt-1">說得出自己的不同</p><p class="text-sm text-[#D4AF37]">看 4 大核心成果 →</p></div>
-      </a>
-      <div class="glass rounded-2xl p-5 flex gap-4 items-start">
-        <i data-lucide="map-pin" class="w-6 h-6 text-[#D4AF37] shrink-0 mt-1"></i>
-        <div class="min-w-0"><p class="text-xs tracking-[.2em] text-[#9AA3B5]">上課地點</p><p class="font-bold mt-1">台北市區</p><p class="text-sm text-[#9AA3B5]">捷運站附近，報名後通知</p></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CALCULATOR ============ -->
-  <section id="calculator" class="relative gutter py-20 md:py-28 bg-gradient-to-b from-[#0B0F19] via-[#0F1422] to-[#0B0F19] border-y border-white/5">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto">
-        <h2 class="font-serif font-bold text-3xl sm:text-4xl leading-snug">你也可以再想想</h2>
-        <p class="mt-4 text-[#9AA3B5]"><span class="inline-block whitespace-nowrap">把「再想想」換算成數字。</span><span class="inline-block whitespace-nowrap">看看晚一點開始，</span><span class="inline-block whitespace-nowrap">隱藏在帳面下的損失。</span></p>
-      </div>
-
-      <div class="mt-12 grid lg:grid-cols-2 gap-6 lg:gap-8">
-        <!-- Inputs -->
-        <div class="glass rounded-3xl p-6 sm:p-8 flex flex-col gap-8 min-w-0">
-          <div>
-            <div class="flex items-center justify-between gap-3 mb-3 flex-wrap">
-              <label for="salary" class="font-medium">目前薪資</label>
-              <div class="inline-flex rounded-full border border-[#D4AF37]/40 p-0.5 text-sm" role="group" aria-label="薪資單位">
-                <button type="button" data-unit="month" class="unitBtn rounded-full px-4 py-1.5" aria-pressed="true">月薪</button>
-                <button type="button" data-unit="year" class="unitBtn rounded-full px-4 py-1.5" aria-pressed="false">年薪</button>
-              </div>
-            </div>
-            <div class="flex items-center gap-2"><span class="text-[#9AA3B5]">NT$</span><input id="salary" type="number" inputmode="numeric" min="0" step="1000" value="50000" class="numfield text-lg" style="width:100%;"></div>
-            <p id="salaryHint" class="mt-2 text-xs text-[#6B7385]">以月薪 × 12 個月換算；有年終獎金的話，切換成「年薪」填總額更準確</p>
-            <div class="mt-4 glass-gold rounded-2xl px-5 py-4 flex items-center justify-between gap-4">
-              <span class="flex items-center gap-2 text-sm whitespace-nowrap"><i data-lucide="calculator" class="w-4 h-4 text-[#D4AF37]"></i>自動換算時薪</span>
-              <span class="tabnum font-bold text-xl sm:text-2xl text-[#F5EEDC] whitespace-nowrap">NT$ <span id="curHr">300</span><span class="text-sm text-[#9AA3B5] font-normal"> /hr</span></span>
-            </div>
-          </div>
-
-          <div>
-            <div class="flex items-center justify-between gap-3 mb-3">
-              <label for="ideal" class="font-medium"><span class="inline-block whitespace-nowrap">每週有幾小時，</span><span class="inline-block whitespace-nowrap">花在做完就歸零的事上？</span></label>
-              <div class="flex items-center gap-2 text-sm text-[#9AA3B5] shrink-0"><input id="idealN" type="number" class="numfield" min="1" max="20" step="1" aria-label="每週小時數">小時</div>
-            </div>
-            <input id="ideal" type="range" min="1" max="20" step="1" value="5">
-            <div class="flex justify-between text-xs text-[#6B7385] mt-2 tabnum"><span>1</span><span>20</span></div>
-            <div class="mt-3 rounded-xl border border-[#D4AF37]/25 px-4 py-3 text-xs text-[#9AA3B5] leading-[1.9]"><p class="text-[#C9CFDA] font-medium">怎麼算「做完就歸零」？做完一件事，下面三樣都沒有，就算：</p><ul class="mt-1"><li class="flex gap-2"><span class="text-[#D4AF37]">✕</span><span><strong class="text-[#C9CFDA]">沒留下方法</strong>：下次遇到還要重做</span></li><li class="flex gap-2"><span class="text-[#D4AF37]">✕</span><span><strong class="text-[#C9CFDA]">沒留下證據</strong>：說不出成果或案例</span></li><li class="flex gap-2"><span class="text-[#D4AF37]">✕</span><span><strong class="text-[#C9CFDA]">沒留下信任</strong>：沒有人因此更想找你</span></li></ul><p class="mt-1">這些事不一定不重要，很多是非做不可的；差別在於，有沒有從中留下點什麼。</p></div>
-            <p id="idealHint" class="mt-2 text-xs text-[#F59E0B]"></p>
-          </div>
-
-          <div class="rounded-2xl border border-white/10 px-5 py-4 flex items-center justify-between gap-4">
-            <span class="flex items-center gap-2 text-sm"><i data-lucide="trending-down" class="w-4 h-4 text-[#D4AF37]"></i>每週流失的時間價值</span>
-            <span class="tabnum font-bold text-xl sm:text-2xl text-[#F59E0B] whitespace-nowrap">NT$ <span id="gap">1,500</span><span class="text-sm text-[#9AA3B5] font-normal"> /週</span></span>
-          </div>
-
-          <div>
-            <p class="font-medium"><span class="inline-block whitespace-nowrap">如果不做任何改變，</span><span class="inline-block whitespace-nowrap">你打算什麼時候開始行動？</span></p>
-            <div class="mt-3 grid grid-cols-3 gap-2 text-sm" role="group" aria-label="打算開始的時間">
-              <button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="0">現在</button>
-              <button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="3">3 個月後</button>
-              <button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="6">半年後</button>
-              <button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="12">1 年後</button>
-              <button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="24">2 年後</button>
-              <button type="button" class="startBtn rounded-xl border border-[#D4AF37]/30 px-2 py-2.5" data-m="36" data-never="1">還沒想過</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Result -->
-        <div class="relative rounded-3xl p-6 sm:p-10 overflow-hidden border border-[#F59E0B]/40 bg-gradient-to-br from-[#1A1408] via-[#120F0A] to-[#0B0F19] flex flex-col min-w-0">
-          <div class="aura w-80 h-80 bg-[#F59E0B]/20 -top-24 -right-24"></div>
-          <div class="relative">
-            <p id="lossLabel" class="text-sm sm:text-base tracking-[.08em] text-[#D4AF37]">晚 1 年開始，你沒意識到的損失</p>
-            <p id="lossWrap" class="mt-4 font-num font-bold leading-none text-[#F59E0B] pulse whitespace-nowrap overflow-hidden" style="font-size: 4.5rem;">
-              <span class="text-[.45em] align-top mr-1">NT$</span><span id="loss" class="tabnum">78,000</span>
-            </p>
-            <p class="mt-3 text-sm text-[#9AA3B5] tabnum">
-              <span id="formula">公式：你的時薪 × 每週小時數 × 52 週</span>
-            </p>
-
-            <p id="lossNote" class="mt-6 text-[#C9CFDA] leading-[1.9]">這些時間不會出現在你的存摺上，<br>也沒有累積成你的資產。</p>
-
-            <a href="#plans" class="btn-gold mt-8 rounded-full px-7 py-4 inline-flex items-center justify-center gap-2 w-full sm:w-auto">
-              停止付拖延稅，查看方案 <i data-lucide="arrow-right" class="w-5 h-5"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ PAIN & VALUE ============ -->
-  <section id="value" class="gutter py-20 md:py-28">
-    <div class="max-w-6xl mx-auto">
-      <div class="grid lg:grid-cols-[.9fr_1.1fr] gap-10 lg:gap-16 items-start">
-        <div class="lg:sticky lg:top-28 min-w-0">
-          <h2 class="font-serif font-bold text-3xl sm:text-4xl leading-snug">這些時刻，<br>你是不是也遇過？</h2>
-          <p class="mt-5 text-[#9AA3B5] max-w-md">不是你不夠好。<span class="inline-block whitespace-nowrap">是還沒有人陪你，</span><span class="inline-block whitespace-nowrap">把這些年的累積整理清楚。</span></p>
-        </div>
-        <div class="flex flex-col gap-4 min-w-0">
-          <div class="glass rounded-2xl p-6 flex gap-5">
-            <i data-lucide="id-card" class="w-7 h-7 text-[#D4AF37] shrink-0"></i>
-            <div><h3 class="font-bold text-lg">當被問到「你在做什麼？」</h3><p class="text-[#9AA3B5] mt-1">只說得出職稱和年資。明明做了很多事，一開口卻只剩公司名字和頭銜。104 履歷診療室也觀察到，求職者最常問的就是「我到底適合什麼？」</p></div>
-          </div>
-          <div class="glass rounded-2xl p-6 flex gap-5">
-            <i data-lucide="trending-down" class="w-7 h-7 text-[#D4AF37] shrink-0"></i>
-            <div><h3 class="font-bold text-lg">做得越久，反而越不安</h3><p class="text-[#9AA3B5] mt-1">組織調整、新主管、新工具一來，就開始懷疑自己。人力銀行調查，45 歲以上工作者有 95.1% 自認有職場恐慌。</p></div>
-          </div>
-          <div class="glass rounded-2xl p-6 flex gap-5">
-            <i data-lucide="cpu" class="w-7 h-7 text-[#D4AF37] shrink-0"></i>
-            <div><h3 class="font-bold text-lg">看著新一代用 AI 完成你熟悉的工作</h3><p class="text-[#9AA3B5] mt-1">你知道自己會的不只這些，卻說不出差別在哪裡。AI 越能幹，你越需要說清楚，哪些事、哪些判斷只有你可以。</p></div>
-          </div>
-          <div class="glass rounded-2xl p-6 flex gap-5">
-            <i data-lucide="repeat" class="w-7 h-7 text-[#D4AF37] shrink-0"></i>
-            <div><h3 class="font-bold text-lg">上了很多課，改變卻無感</h3><p class="text-[#9AA3B5] mt-1">研究發現，新行為平均要重複約 66 天，才會變成自然而然的習慣；另一項實驗也發現，只靠自己練習不容易達成目標，有教練或團體陪伴的人，拖延明顯減少。改變需要重複，也需要有人在旁邊看著，特別是卡關的你。</p></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="mt-16 max-w-3xl mx-auto rounded-3xl border border-[#F59E0B]/40 bg-gradient-to-br from-[#1A1408] to-[#0B0F19] p-6 sm:p-10">
-        <h3 class="font-serif font-bold text-2xl sm:text-3xl">為什麼是現在？</h3>
-        <ul class="mt-6 flex flex-col gap-4 text-[#C9CFDA] leading-[1.9]">
-          <li class="flex gap-3"><i data-lucide="hourglass" class="w-5 h-5 text-[#F59E0B] shrink-0 mt-1.5"></i><span>上班族自己預估，平均 2.56 年內，工作內容就會被 AI 明顯改變。等到改變發生才整理，選擇已經變少了。</span></li>
-          <li class="flex gap-3"><i data-lucide="sprout" class="w-5 h-5 text-[#F59E0B] shrink-0 mt-1.5"></i><span>資產會複利。越早看清楚自己的定位，接下來的每一份努力，就越早開始累積在對的地方。</span></li>
-          <li class="flex gap-3"><i data-lucide="users" class="w-5 h-5 text-[#F59E0B] shrink-0 mt-1.5"></i><span>小班制，每季只開一梯。錯過這一梯，下一次是三個月後，又損失三個月的時間價值。</span></li>
-        </ul>
-        <p class="mt-6 text-xs text-[#6B7385]">資料來源：1111 人力銀行與臺北市勞動局「2026 上班族 AI 焦慮與職涯準備調查」；人力銀行 2026 年中高齡工作者調查；104 履歷診療室；Lally et al. (2010), European Journal of Social Psychology；Losch et al. (2016), Frontiers in Psychology。</p>
-      </div>
-
-      <div class="hair my-20"></div>
-
-      <div id="outcomes" class="text-center max-w-2xl mx-auto scroll-mt-24">
-        <h2 class="font-serif font-bold text-3xl sm:text-4xl leading-snug"><span class="inline-block whitespace-nowrap">當天你會完成</span> <span class="inline-block whitespace-nowrap">4 大核心成果</span></h2>
-      </div>
-
-      <div class="mt-12 grid sm:grid-cols-2 gap-5">
-        <article class="glass rounded-3xl p-7 flex flex-col gap-4">
-          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-xl grid place-items-center bg-[#D4AF37]/15 border border-[#D4AF37]/40"><i data-lucide="compass" class="w-5 h-5 text-[#D4AF37]"></i></span><h3 class="font-serif font-bold text-xl">NLP 內外在對齊指南</h3></div>
-          <p class="text-[#9AA3B5]">從屬等級（Logical Levels）六層垂直梳理：環境、行為、能力、信念、身分、使命。找出卡住你的那一層，讓想法、能力與行動朝同一個方向前進。</p>
-          <p class="text-[#F5EEDC] border-t border-[#D4AF37]/20 pt-4"><span class="text-[#D4AF37]">對你的幫助｜</span>管理大師麥可・波特說，策略的本質是選擇不做什麼。內外在對齊，幫你刪除不做的事，把有限的時間花在最能有效累積資產的事情上，執行時也不再內耗。</p>
-        </article>
-        <article class="glass rounded-3xl p-7 flex flex-col gap-4">
-          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-xl grid place-items-center bg-[#D4AF37]/15 border border-[#D4AF37]/40"><i data-lucide="target" class="w-5 h-5 text-[#D4AF37]"></i></span><h3 class="font-serif font-bold text-xl">馬上可開始的 90 日行動計畫與成果發表會</h3></div>
-          <p class="text-[#9AA3B5]">鎖定一項資產、一個 90 天成果，訂出明確檢核點，讓熱情退去之後，計畫依然有路可走。</p>
-          <p class="text-[#F5EEDC] border-t border-[#D4AF37]/20 pt-4"><span class="text-[#D4AF37]">對你的幫助｜</span>90 天，剛好走過新習慣平均需要的 66 天。三個月後在發表會上，你看得見具體的進展，而不是又一個沒完成的計畫。</p>
-        </article>
-        <article class="glass rounded-3xl p-7 flex flex-col gap-4">
-          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-xl grid place-items-center bg-[#D4AF37]/15 border border-[#D4AF37]/40"><i data-lucide="landmark" class="w-5 h-5 text-[#D4AF37]"></i></span><h3 class="font-serif font-bold text-xl">個人的職涯資產負債表</h3></div>
-          <p class="text-[#9AA3B5]">算出個人資產淨值分數，並定位三年後的目標位置，像經營一家公司一樣經營自己。</p>
-          <p class="text-[#F5EEDC] border-t border-[#D4AF37]/20 pt-4"><span class="text-[#D4AF37]">對你的幫助｜</span>看清達到目標需要哪些資源，知道放大哪一項，可以走得更省力。</p>
-        </article>
-        <article class="glass rounded-3xl p-7 flex flex-col gap-4">
-          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-xl grid place-items-center bg-[#D4AF37]/15 border border-[#D4AF37]/40"><i data-lucide="quote" class="w-5 h-5 text-[#D4AF37]"></i></span><h3 class="font-serif font-bold text-xl">人生價值句 ＆ Be 宣言</h3></div>
-          <p class="text-[#9AA3B5]">提煉你專屬的核心價值句。不只靠職稱介紹自己，也能自信說出你獨特的價值定位。</p>
-          <p class="text-[#F5EEDC] border-t border-[#D4AF37]/20 pt-4"><span class="text-[#D4AF37]">對你的幫助｜</span>在重要場合，一句話就讓人記住你，吸引對的資源靠近。</p>
-        </article>
-      </div>
-
-      <div class="mt-16 text-center text-[#C9CFDA]">
-        <p class="tabnum"><i data-lucide="calendar-days" class="inline w-5 h-5 text-[#D4AF37] -mt-1 mr-1"></i><span class="inline-block whitespace-nowrap">1/16(六) 09:00–17:00</span><span class="mx-2 text-[#6B7385]">・</span><span class="inline-block whitespace-nowrap">台北市區捷運站附近</span></p>
-        <p class="mt-2 text-sm text-[#9AA3B5]"><span class="inline-block whitespace-nowrap">確切地點於報名後通知，</span><span class="inline-block whitespace-nowrap">含午餐與茶點</span></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ COACH ============ -->
-  <section id="coach" class="relative gutter py-20 md:py-28 bg-gradient-to-b from-[#0B0F19] via-[#0F1422] to-[#0B0F19] border-y border-white/5">
-    <div class="aura w-[460px] h-[460px] bg-[#D4AF37]/10 top-20 -left-40"></div>
-    <div class="relative max-w-6xl mx-auto text-center lg:text-left mb-10">
-      <p class="text-sm tracking-[.25em] text-[#D4AF37] mb-4">工作坊引導人</p>
-      <h2 class="font-serif font-black text-4xl sm:text-5xl tracking-wide">Ginger 林逸蓁</h2>
-      <p class="mt-3 text-lg text-[#D4AF37] tracking-[.2em]">《把資歷變資產》作者</p>
-    </div>
-    <div class="relative max-w-6xl mx-auto grid lg:grid-cols-[.8fr_1.2fr] gap-12 lg:gap-16 items-start">
-      <div class="max-w-[400px] w-full mx-auto lg:mx-0">
-        <div class="frame"><img src="ginger-profile.jpg" alt="Ginger 林逸蓁" loading="lazy"></div>
-        <div class="mt-6 grid grid-cols-3 gap-3 text-center">
-          <div class="glass rounded-xl py-3"><p class="num text-3xl font-bold text-[#D4AF37]">20<span class="text-lg">+</span></p><p class="text-[11px] text-[#9AA3B5] tracking-wider">年經營層幕僚</p></div>
-          <div class="glass rounded-xl py-3"><p class="num text-3xl font-bold text-[#D4AF37]">NLP</p><p class="text-[11px] text-[#9AA3B5] tracking-wider">專業執行師</p></div>
-          <div class="glass rounded-xl py-3"><p class="num text-3xl font-bold text-[#D4AF37]">GPHR</p><p class="text-[11px] text-[#9AA3B5] tracking-wider">HRCI 國際認證</p></div>
-        </div>
-      </div>
-
-      <div class="min-w-0">
-        <p class="font-serif font-bold text-xl text-[#F5EEDC]">Ginger 帶給你的</p>
-        <div class="mt-5 flex flex-col gap-5 text-[#C9CFDA] leading-[1.95] max-w-[40em]">
-          <p class="flex gap-3"><i data-lucide="building-2" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-1.5"></i><span><strong class="block text-[#F5EEDC]">我知道組織真正看重什麼</strong>在台灣大型集團旗下企業擔任經營層幕僚超過 20 年，歷任<strong class="text-[#F5EEDC]">董事長特助、經營企劃主管及企業內部講師</strong>。我看過企業怎麼評估一個人、把重要的事交給誰。</span></p>
-          <p class="flex gap-3"><i data-lucide="presentation" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-1.5"></i><span><strong class="block text-[#F5EEDC]">我陪很多人走過這一段</strong>15 年以上企業內訓經驗，帶過基層到中高階主管；也是 104 人力銀行 Giver 職涯志工，看過太多優秀的人，卡在說不清楚自己。</span></p>
-          <p class="flex gap-3"><i data-lucide="footprints" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-1.5"></i><span><strong class="block text-[#F5EEDC]">這套方法，我先用在自己身上</strong>在正職之外，我利用假日，走進沒有職稱保護的真實市場，從頭建立信任、被拒絕、再調整，親身驗證什麼樣的經驗帶得到新的地方。</span></p>
-          <p class="flex gap-3"><i data-lucide="handshake" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-1.5"></i><span><strong class="block text-[#F5EEDC]">讓你的價值被聽懂</strong>曾接受國際企業家導師 Dan Lok 的高價值成交與教練訓練，把價值判斷轉化為每個人都能運用的溝通方法。</span></p>
-          <p class="flex gap-3"><i data-lucide="brain" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-1.5"></i><span><strong class="block text-[#F5EEDC]">讓改變落地</strong>深度結合 NLP（神經語言程式學），將思維、行為與價值創造之間的關係，轉化為讓你的價值放大的系統化落地工具。</span></p>
-        </div>
-
-        <div class="hair my-9"></div>
-
-        <p class="text-sm tracking-[.25em] text-[#9AA3B5] mb-4">學歷與專業資格</p>
-        <ul class="grid sm:grid-cols-2 gap-3">
-          <li class="glass rounded-xl px-4 py-3 flex gap-3 items-start"><i data-lucide="graduation-cap" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i><span class="text-sm">國立臺灣師範大學 EMBA</span></li>
-          <li class="glass rounded-xl px-4 py-3 flex gap-3 items-start"><i data-lucide="graduation-cap" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i><span class="text-sm">東吳大學日本語文學系、國際貿易學系雙學士</span></li>
-          <li class="glass-gold rounded-xl px-4 py-3 flex gap-3 items-start"><i data-lucide="award" class="w-5 h-5 text-[#F59E0B] shrink-0 mt-0.5"></i><span class="text-sm">美國人力資源認證協會（HRCI）全球人力資源管理師（GPHR®）</span></li>
-          <li class="glass-gold rounded-xl px-4 py-3 flex gap-3 items-start"><i data-lucide="award" class="w-5 h-5 text-[#F59E0B] shrink-0 mt-0.5"></i><span class="text-sm">美國神經語言程式學委員會（ABNLP）NLP 專業執行師</span></li>
-          <li class="glass rounded-xl px-4 py-3 flex gap-3 items-start"><i data-lucide="badge-check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i><span class="text-sm">勞動部就業服務乙級技術士 ＆ 就業服務專業人員資格</span></li>
-          <li class="glass rounded-xl px-4 py-3 flex gap-3 items-start"><i data-lucide="heart-handshake" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i><span class="text-sm">104 人力銀行 Giver 職涯志工</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============ VOICES ============ -->
-  <section id="voices" class="gutter py-20 md:py-28">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto">
-        <h2 class="font-serif font-bold text-3xl sm:text-4xl leading-snug">過去課程學員怎麼說</h2>
-        <p class="mt-4 text-[#9AA3B5]"><span class="inline-block whitespace-nowrap">這些是 Ginger「職涯資產認知課程」的學員分享。</span></p>
-      </div>
-      <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-          <figure class="min-w-0">
-            <button type="button" class="yt glass rounded-2xl overflow-hidden relative block w-full aspect-video" data-id="0EcuDlhpc8I" aria-label="播放外商學員的分享影片">
-              <img src="https://i.ytimg.com/vi/0EcuDlhpc8I/hqdefault.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-80">
-              <span class="absolute inset-0 grid place-items-center"><span class="w-12 h-12 rounded-full grid place-items-center bg-[#0B0F19]/70 border border-[#D4AF37]/60"><i data-lucide="play" class="w-5 h-5 text-[#D4AF37]"></i></span></span>
-            </button>
-            <figcaption class="mt-3 text-sm text-[#C9CFDA]">外商</figcaption>
-          </figure>
-          <figure class="min-w-0">
-            <button type="button" class="yt glass rounded-2xl overflow-hidden relative block w-full aspect-video" data-id="-dSXpSFXbhM" aria-label="播放醫療業學員的分享影片">
-              <img src="https://i.ytimg.com/vi/-dSXpSFXbhM/hqdefault.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-80">
-              <span class="absolute inset-0 grid place-items-center"><span class="w-12 h-12 rounded-full grid place-items-center bg-[#0B0F19]/70 border border-[#D4AF37]/60"><i data-lucide="play" class="w-5 h-5 text-[#D4AF37]"></i></span></span>
-            </button>
-            <figcaption class="mt-3 text-sm text-[#C9CFDA]">醫療業</figcaption>
-          </figure>
-          <figure class="min-w-0">
-            <button type="button" class="yt glass rounded-2xl overflow-hidden relative block w-full aspect-video" data-id="rmDhsEpZLg8" aria-label="播放創業籌備學員的分享影片">
-              <img src="https://i.ytimg.com/vi/rmDhsEpZLg8/hqdefault.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-80">
-              <span class="absolute inset-0 grid place-items-center"><span class="w-12 h-12 rounded-full grid place-items-center bg-[#0B0F19]/70 border border-[#D4AF37]/60"><i data-lucide="play" class="w-5 h-5 text-[#D4AF37]"></i></span></span>
-            </button>
-            <figcaption class="mt-3 text-sm text-[#C9CFDA]">創業籌備</figcaption>
-          </figure>
-          <figure class="min-w-0">
-            <button type="button" class="yt glass rounded-2xl overflow-hidden relative block w-full aspect-video" data-id="7pyArtVvUYE" aria-label="播放金融業學員的分享影片">
-              <img src="https://i.ytimg.com/vi/7pyArtVvUYE/hqdefault.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-80">
-              <span class="absolute inset-0 grid place-items-center"><span class="w-12 h-12 rounded-full grid place-items-center bg-[#0B0F19]/70 border border-[#D4AF37]/60"><i data-lucide="play" class="w-5 h-5 text-[#D4AF37]"></i></span></span>
-            </button>
-            <figcaption class="mt-3 text-sm text-[#C9CFDA]">金融業</figcaption>
-          </figure>
-          <figure class="min-w-0">
-            <button type="button" class="yt glass rounded-2xl overflow-hidden relative block w-full aspect-video" data-id="SCFwcpIbST8" aria-label="播放半導體業學員的分享影片">
-              <img src="https://i.ytimg.com/vi/SCFwcpIbST8/hqdefault.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-80">
-              <span class="absolute inset-0 grid place-items-center"><span class="w-12 h-12 rounded-full grid place-items-center bg-[#0B0F19]/70 border border-[#D4AF37]/60"><i data-lucide="play" class="w-5 h-5 text-[#D4AF37]"></i></span></span>
-            </button>
-            <figcaption class="mt-3 text-sm text-[#C9CFDA]">半導體業</figcaption>
-          </figure>
-          <figure class="min-w-0">
-            <button type="button" class="yt glass rounded-2xl overflow-hidden relative block w-full aspect-video" data-id="HJIODIJPXx4" aria-label="播放電子零組件相關業學員的分享影片">
-              <img src="https://i.ytimg.com/vi/HJIODIJPXx4/hqdefault.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-80">
-              <span class="absolute inset-0 grid place-items-center"><span class="w-12 h-12 rounded-full grid place-items-center bg-[#0B0F19]/70 border border-[#D4AF37]/60"><i data-lucide="play" class="w-5 h-5 text-[#D4AF37]"></i></span></span>
-            </button>
-            <figcaption class="mt-3 text-sm text-[#C9CFDA]">電子零組件相關業</figcaption>
-          </figure>
-          <figure class="min-w-0">
-            <button type="button" class="yt glass rounded-2xl overflow-hidden relative block w-full aspect-video" data-id="twC9rrpAoKw" aria-label="播放航太業學員的分享影片">
-              <img src="https://i.ytimg.com/vi/twC9rrpAoKw/hqdefault.jpg" alt="" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-80">
-              <span class="absolute inset-0 grid place-items-center"><span class="w-12 h-12 rounded-full grid place-items-center bg-[#0B0F19]/70 border border-[#D4AF37]/60"><i data-lucide="play" class="w-5 h-5 text-[#D4AF37]"></i></span></span>
-            </button>
-            <figcaption class="mt-3 text-sm text-[#C9CFDA]">航太業</figcaption>
-          </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ VALUE STACK ============ -->
-  <section id="stack" class="gutter py-20 md:py-28">
-    <div class="max-w-3xl mx-auto">
-      <div class="text-center">
-        <h2 class="font-serif font-bold text-3xl sm:text-4xl leading-snug"><span class="inline-block whitespace-nowrap">你付的是一天，</span><span class="inline-block whitespace-nowrap">帶回去的是接下來 90 天</span></h2>
-        <p class="mt-4 text-[#9AA3B5]">報名工作坊，就包含以下內容：</p>
-      </div>
-      <ul class="mt-10 divide-y divide-[#D4AF37]/20 border-y border-[#D4AF37]/20">
-        <li class="py-6 grid sm:grid-cols-[1fr_auto] gap-x-8 gap-y-2">
-          <h3 class="font-bold text-lg text-[#F5EEDC]">一日小班實戰工作坊</h3>
-          <p class="sm:row-span-2 sm:text-right text-[#D4AF37] tabnum whitespace-nowrap">價值 NT$ 8,800</p>
-          <p class="text-[#C9CFDA] leading-[1.9]">你不是沒能力，只是從來沒有人陪你把這十幾年攤開來看一次。這一天，你會看見哪些經驗還在增值、哪些正在跌價，以及你和別人真正不一樣的地方。</p>
-        </li>
-        <li class="py-6 grid sm:grid-cols-[1fr_auto] gap-x-8 gap-y-2">
-          <h3 class="font-bold text-lg text-[#F5EEDC]">課後一對一面談 45 分鐘</h3>
-          <p class="sm:row-span-2 sm:text-right text-[#D4AF37] tabnum whitespace-nowrap">價值 NT$ 3,600</p>
-          <p class="text-[#C9CFDA] leading-[1.9]">工作坊無法顧及所有人的產出，Ginger 特別另外空出時間，針對你的狀況，協助你再次梳理。</p>
-        </li>
-        <li class="py-6 grid sm:grid-cols-[1fr_auto] gap-x-8 gap-y-2">
-          <h3 class="font-bold text-lg text-[#F5EEDC]">90 天成果發表會<span class="block mt-1 text-sm font-normal text-[#D4AF37]">讓你更有達成目標的行動力，以及拿到成果。</span></h3>
-          <p class="sm:row-span-2 sm:text-right text-[#D4AF37] tabnum whitespace-nowrap">無價</p>
-          <p class="text-[#C9CFDA] leading-[1.9]">計畫最常死在剛開始的那幾週，不是因為不想做，而是沒有人在終點等你。90 天後，同一群人再聚一次，每個人上台說：這 90 天，我變成了什麼樣子。知道有這一天，你就會走到這一天。</p>
-        </li>
-        <li class="py-6 grid sm:grid-cols-[1fr_auto] gap-x-8 gap-y-2">
-          <h3 class="font-bold text-lg text-[#F5EEDC]">資產升級共學群 90 天</h3>
-          <p class="sm:row-span-2 sm:text-right text-[#D4AF37] tabnum whitespace-nowrap">價值 NT$ 120／月，共 NT$ 360</p>
-          <p class="text-[#C9CFDA] leading-[1.9]">一個人改變很難堅持，身邊都是不想改變的人更難。這裡的每個人，都在做同一件事。90 天內免費體驗社團內所有的預錄課程，也可以隨時在社群發問。<span class="block mt-1 text-xs text-[#9AA3B5]">讀者方案專屬，完課後經入群面談加入</span></p>
-        </li>
-        <li class="py-6 grid sm:grid-cols-[1fr_auto] gap-x-8 gap-y-2">
-          <h3 class="font-bold text-lg text-[#F5EEDC]">《把資歷變資產》實體書</h3>
-          <p class="sm:row-span-2 sm:text-right text-[#D4AF37] tabnum whitespace-nowrap">價值 NT$ 480</p>
-          <p class="text-[#C9CFDA] leading-[1.9]">課後忘了方法，翻開就找得到。<span class="block mt-1 text-xs text-[#9AA3B5]">一般方案現場致贈</span></p>
-        </li>
-      </ul>
-      <div class="mt-10 text-center">
-        <p class="text-[#9AA3B5]">合計總價值超過</p>
-        <p class="mt-1 num font-bold text-4xl sm:text-5xl text-[#F5EEDC] tabnum">NT$ 12,700</p>
-        <p class="mt-2 text-xs text-[#6B7385] tabnum">一般方案（含實體書）NT$ 12,880；讀者方案（含共學群）NT$ 12,760</p>
-        <p class="mt-4 text-lg"><span class="inline-block whitespace-nowrap">一般方案 <strong class="text-[#F59E0B] tabnum">NT$ 8,800</strong></span><span class="mx-3 text-[#6B7385]">／</span><span class="inline-block whitespace-nowrap">讀者方案 <strong class="text-[#F59E0B] tabnum">NT$ 6,800</strong></span></p>
-        <p class="mt-6 text-[#C9CFDA] leading-[1.9] max-w-xl mx-auto"><span class="inline-block whitespace-nowrap">和一年流失的時間價值相比</span><span class="inline-block whitespace-nowrap">（試算約 NT$ 78,000），</span><span class="inline-block whitespace-nowrap">這一天不到它的八分之一。</span><br><span class="inline-block whitespace-nowrap">90 天陪跑計畫，</span><span class="inline-block whitespace-nowrap">平均每日不到 NT$ 98。</span></p>
-        <a href="#plans" class="btn-gold mt-8 rounded-full px-7 py-4 inline-flex items-center justify-center gap-2">查看報名方案 <i data-lucide="arrow-right" class="w-5 h-5"></i></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ PLANS ============ -->
-  <section id="plans" class="gutter py-20 md:py-28">
-    <div class="max-w-6xl mx-auto">
-      <div class="text-center max-w-2xl mx-auto">
-        <p class="eyebrow mb-4">Choose Your Step</p>
-        <h2 class="font-serif font-bold text-3xl sm:text-4xl leading-snug"><span class="inline-block whitespace-nowrap">三種起步方式，</span><span class="inline-block whitespace-nowrap">選一個今天就開始</span></h2>
-        <p class="mt-4 text-[#9AA3B5]"><span class="inline-block whitespace-nowrap">從一本書建立底層思維，</span><span class="inline-block whitespace-nowrap">或直接進教室，</span><span class="inline-block whitespace-nowrap">一天完成 90 日行動計畫。</span></p>
-      </div>
-
-      <div class="mt-14 grid lg:grid-cols-3 gap-6 items-stretch">
-        <!-- Plan 1 -->
-        <article class="glass rounded-3xl p-6 sm:p-8 flex flex-col order-2 lg:order-1 min-w-0">
-          <span class="self-start text-xs tracking-[.2em] px-3 py-1 rounded-full border border-white/15 text-[#9AA3B5]">入門輕量</span>
-          <h3 class="mt-5 font-serif font-bold text-2xl leading-snug">我先買書<br>《把資歷變資產》</h3>
-          <p class="mt-3 text-[#9AA3B5] text-[15px]">先透過書籍建立 G.A.M.E. 職涯資產底層思維。</p>
-
-          <div class="mt-6 rounded-2xl border border-[#D4AF37]/40 bg-[#D4AF37]/[.06] p-5">
-            <p class="font-bold flex items-center gap-2"><i data-lucide="pen-tool" class="w-4 h-4 text-[#D4AF37]"></i>作者親簽珍藏版</p>
-            <p class="mt-2 text-sm text-[#C9CFDA] leading-[1.85]">如果你想收藏 Ginger 親簽版，可以透過這個訂購連結購買。由 Ginger 親自包裝，為你寫上祝福，價格已含運費。</p>
-            <a href="https://p.ecpay.com.tw/FDA7322" target="_blank" rel="noopener" class="btn-gold mt-4 rounded-full px-5 py-3 w-full inline-flex items-center justify-center gap-2 text-sm">訂購親簽版 <i data-lucide="external-link" class="w-4 h-4"></i></a>
-          </div>
-
-          <div class="mt-4 rounded-2xl border border-white/10 p-5 flex-1 flex flex-col">
-            <p class="font-bold flex items-center gap-2"><i data-lucide="library" class="w-4 h-4 text-[#D4AF37]"></i>各大網路通路</p>
-            <p class="mt-2 text-sm text-[#9AA3B5] leading-[1.85]">也可以在誠品、博客來等大型網路通路及實體書店選購。好處是可以累積紅利點數，要買其他書的話，也有機會湊免運。</p>
-            <div class="mt-4 grid gap-2">
-              <a href="https://www.books.com.tw/products/0011062930?loc=M_0006_052&amp;srsltid=AU7gw4UXlqe9k7perdBuFiN3puIvHXEONXekBg8NBS7T6qCQ4THIba5M" target="_blank" rel="noopener" class="btn-ghost rounded-full px-5 py-2.5 inline-flex items-center justify-between text-sm"><span>博客來</span><i data-lucide="arrow-up-right" class="w-4 h-4 text-[#D4AF37]"></i></a>
-              <a href="https://www.eslite.com/product/10012013192683223251008?srsltid=AU7gw4UnSf-AsCa0kFJjTXbAlhiOPWBaVwwZZt9QOH1i7s1wxKm3kyA9" target="_blank" rel="noopener" class="btn-ghost rounded-full px-5 py-2.5 inline-flex items-center justify-between text-sm"><span>誠品線上</span><i data-lucide="arrow-up-right" class="w-4 h-4 text-[#D4AF37]"></i></a>
-              <a href="https://www.momoshop.com.tw/product/15681273?srsltid=AU7gw4VZi8VctEe563kjT_7tPMKylgnyjJmsYU6nRPmjukhb3_tYSOcx" target="_blank" rel="noopener" class="btn-ghost rounded-full px-5 py-2.5 inline-flex items-center justify-between text-sm"><span>MOMO 購物網</span><i data-lucide="arrow-up-right" class="w-4 h-4 text-[#D4AF37]"></i></a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Plan 2 (featured) -->
-        <article class="relative rounded-3xl p-[2px] order-1 lg:order-2 bg-gradient-to-b from-[#F7E7A6] via-[#D4AF37] to-[#F59E0B] shadow-[0_0_80px_-20px_rgba(245,158,11,.6)] lg:-mt-4 lg:mb-[-1rem] min-w-0">
-          <div class="h-full rounded-[22px] bg-gradient-to-b from-[#1A1408] to-[#0E1018] p-6 sm:p-8 flex flex-col">
-            <span class="self-start text-xs font-bold tracking-[.15em] px-3 py-1 rounded-full btn-gold">⭐ 讀者・合作夥伴限定</span>
-            <h3 class="mt-5 font-serif font-bold text-2xl leading-snug">優惠報名方案</h3>
-            <p class="mt-2 text-sm text-[#C9CFDA]">新書讀者，或持有合作夥伴優惠碼的朋友適用</p>
-            <div class="mt-5">
-              <p class="text-sm text-[#9AA3B5]">原價 <s class="tabnum">NT$ 8,800</s></p>
-              <p class="mt-1 flex items-end gap-2 flex-wrap"><span class="num font-bold text-6xl text-[#F59E0B] leading-none tabnum">6,800</span><span class="text-sm text-[#C9CFDA] pb-1">NT$ ／ 一日完整實戰</span></p>
-              <p class="mt-3 text-sm text-[#C9CFDA] flex items-center gap-2"><i data-lucide="calendar-days" class="w-4 h-4 text-[#D4AF37]"></i><span class="tabnum"><span class="inline-block whitespace-nowrap">1/16(六) 09:00–17:00 ・</span> <span class="inline-block whitespace-nowrap">台北市區捷運站附近</span></span></p>
-              <p class="mt-3 inline-block text-xs font-bold px-2.5 py-1 rounded-md bg-[#F59E0B]/15 text-[#F59E0B]">立省 NT$ 2,000</p>
-            </div>
-            <ul class="mt-6 flex flex-col gap-3 text-[15px] flex-1">
-              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>全日 8hr 工作坊實戰入場</li>
-              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>課後一對一面談乙次</li>
-              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>專屬實作講義 ＋ 全套模板</li>
-              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>獨家職涯資產【AI 提詞指令包】</li>
-              <li class="flex gap-3"><i data-lucide="sparkles" class="w-5 h-5 text-[#F59E0B] shrink-0 mt-0.5"></i>90 天後成果發表會</li>
-              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>精緻午餐 ＋ 茶水點心</li>
-            </ul>
-            <details class="mt-6 rounded-2xl border border-[#D4AF37]/40 bg-[#D4AF37]/[.06] px-4 py-3">
-              <summary class="flex items-center justify-between gap-3 text-sm font-bold"><span class="flex items-start gap-2"><i data-lucide="graduation-cap" class="w-5 h-5 text-[#D4AF37] shrink-0"></i><span><span class="inline-block whitespace-nowrap">讀者專屬：</span><span class="inline-block whitespace-nowrap">資產升級共學群入群面談資格</span></span></span><i data-lucide="chevron-down" class="chev w-4 h-4 text-[#D4AF37] shrink-0"></i></summary>
-              <p class="mt-3 text-xs text-[#9AA3B5] leading-relaxed">完課後可申請入群面談，通過後加入，前 90 天免費享有：</p>
-              <ul class="mt-2 flex flex-col gap-1.5 text-sm text-[#C9CFDA] leading-relaxed">
-                <li><strong class="text-[#F5EEDC]">人脈資產</strong>｜與同路夥伴交流，學習建立關係</li>
-                <li><strong class="text-[#F5EEDC]">專業形象</strong>｜在安全環境練習被看見</li>
-                <li><strong class="text-[#F5EEDC]">課程看到飽</strong>｜90 天內資源不限次數觀看</li>
-                <li><strong class="text-[#F5EEDC]">進階機會</strong>｜優先受邀參與進階計畫與合作</li>
-              </ul>
-            </details>
-            <div class="mt-8 flex flex-col gap-3">
-              <p class="text-xs text-[#9AA3B5] text-center"><span class="inline-block whitespace-nowrap">新書讀者：開課當天，帶來你的書</span></p>
-              <a href="https://p.ecpay.com.tw/5096DC6" target="_blank" rel="noopener" class="btn-gold rounded-full px-6 py-4 inline-flex items-center justify-center gap-2">我是新書讀者 <i data-lucide="arrow-right" class="w-5 h-5"></i></a>
-              <button type="button" id="promoToggle" aria-expanded="false" aria-controls="promoBox" class="btn-ghost rounded-full px-6 py-4 inline-flex items-center justify-center gap-2 font-bold"><i data-lucide="ticket" class="w-5 h-5 text-[#D4AF37]"></i>我有優惠碼</button>
-              <div id="promoBox" class="hidden rounded-2xl border border-[#D4AF37]/40 bg-black/30 p-4">
-                <label for="promoInput" class="text-sm text-[#C9CFDA]">請輸入優惠碼</label>
-                <div class="mt-2 flex gap-2">
-                  <input id="promoInput" type="text" autocomplete="off" placeholder="例如：ABC123" class="min-w-0 flex-1 rounded-xl bg-black/40 border border-[#D4AF37]/30 px-3 py-2.5 text-[#F5EEDC] placeholder-[#6B7385]">
-                  <button type="button" id="promoApply" class="btn-gold shrink-0 rounded-xl px-4 py-2.5 text-sm">套用</button>
-                </div>
-                <p id="promoMsg" class="mt-3 text-sm" role="status" aria-live="polite"></p>
-                <a id="promoPay" href="#" target="_blank" rel="noopener" class="hidden btn-gold mt-3 rounded-full px-6 py-3.5 w-full inline-flex items-center justify-center gap-2">以優惠價報名 <i data-lucide="arrow-right" class="w-5 h-5"></i></a>
-              </div>
-              <p class="text-xs text-[#6B7385] text-center">讀者優惠與優惠碼擇一使用，不可併用</p>
-            </div>
-          </div>
-        </article>
-
-        <!-- Plan 3 -->
-        <article class="glass rounded-3xl p-6 sm:p-8 flex flex-col order-3 min-w-0">
-          <span class="self-start text-xs tracking-[.2em] px-3 py-1 rounded-full border border-[#D4AF37]/40 text-[#D4AF37]">快速入場</span>
-          <h3 class="mt-5 font-serif font-bold text-2xl leading-snug">一般實戰方案</h3>
-          <div class="mt-5">
-            <p class="text-sm text-[#9AA3B5]">直接預約席次，現場贈書</p>
-            <p class="mt-1 flex items-end gap-2 flex-wrap"><span class="num font-bold text-6xl text-[#F5EEDC] leading-none tabnum">8,800</span><span class="text-sm text-[#C9CFDA] pb-1">NT$ ／ 一日完整實戰</span></p>
-            <p class="mt-3 text-sm text-[#C9CFDA] flex items-center gap-2"><i data-lucide="calendar-days" class="w-4 h-4 text-[#D4AF37]"></i><span class="tabnum"><span class="inline-block whitespace-nowrap">1/16(六) 09:00–17:00 ・</span> <span class="inline-block whitespace-nowrap">台北市區捷運站附近</span></span></p>
-          </div>
-          <ul class="mt-6 flex flex-col gap-3 text-[15px] flex-1">
-            <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>全日 8hr 工作坊實戰入場</li>
-              <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>課後一對一面談乙次</li>
-            <li class="flex gap-3"><i data-lucide="gift" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>現場額外致贈《把資歷變資產》實體書一本</li>
-            <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>專屬講義 ＋ 全套模板 ＋ AI 提詞包</li>
-            <li class="flex gap-3"><i data-lucide="sparkles" class="w-5 h-5 text-[#F59E0B] shrink-0 mt-0.5"></i>90 天後成果發表會</li>
-            <li class="flex gap-3"><i data-lucide="check" class="w-5 h-5 text-[#D4AF37] shrink-0 mt-0.5"></i>精緻午餐 ＋ 茶水點心</li>
-          </ul>
-          <a href="https://p.ecpay.com.tw/6802199" target="_blank" rel="noopener" class="btn-ghost mt-8 rounded-full px-6 py-4 inline-flex items-center justify-center gap-2 font-bold">直接預約席次 <i data-lucide="arrow-right" class="w-5 h-5 text-[#D4AF37]"></i></a>
-        </article>
-      </div>
-
-      <p class="mt-10 text-center text-sm text-[#9AA3B5] flex items-center justify-center gap-2 flex-wrap"><i data-lucide="lock" class="w-4 h-4 text-[#D4AF37]"></i>付款透過綠界科技 ECPay 安全金流處理</p>
-    </div>
-  </section>
-
-  <!-- ============ FAQ ============ -->
-  <section id="faq" class="gutter py-20 md:py-24 border-t border-white/5">
-    <div class="max-w-3xl mx-auto">
-      <div class="text-center">
-        <p class="eyebrow mb-4">FAQ</p>
-        <h2 class="font-serif font-bold text-3xl sm:text-4xl">常見問題</h2>
-      </div>
-      <div class="mt-10 flex flex-col gap-3">
-        <details class="glass rounded-2xl px-6 py-5">
-          <summary class="flex items-center justify-between gap-4 font-bold">讀者優惠要準備什麼？<i data-lucide="chevron-down" class="chev w-5 h-5 text-[#D4AF37] shrink-0"></i></summary>
-          <p class="mt-4 text-[#9AA3B5] leading-[1.9]">以新書讀者身分完成「優惠報名方案」付款後，請於開課當天，帶來你的《把資歷變資產》。</p>
-        </details>
-        <details class="glass rounded-2xl px-6 py-5">
-          <summary class="flex items-center justify-between gap-4 font-bold">優惠碼要去哪裡取得？<i data-lucide="chevron-down" class="chev w-5 h-5 text-[#D4AF37] shrink-0"></i></summary>
-          <p class="mt-4 text-[#9AA3B5] leading-[1.9]">優惠碼由 Ginger 的合作夥伴（例如合作節目、社群或講座主辦單位）提供，部分優惠碼設有使用期限。在「優惠報名方案」點選「我有優惠碼」並輸入即可。讀者優惠與優惠碼擇一使用，不可併用。</p>
-        </details>
-        <details class="glass rounded-2xl px-6 py-5">
-          <summary class="flex items-center justify-between gap-4 font-bold">「資產升級共學群」是什麼？<i data-lucide="chevron-down" class="chev w-5 h-5 text-[#D4AF37] shrink-0"></i></summary>
-          <p class="mt-4 text-[#9AA3B5] leading-[1.9]">這是給完課學員的延伸學習社群。以新書讀者身分報名的學員，完課後可申請入群面談，通過後加入，前 90 天免費：與同路夥伴交流、學習建立關係，在安全的環境中練習分享與發表，並可不限次數觀看群內的資產累積課程與資源。表現優異的成員，也會優先受邀參與進階計畫與合作。</p>
-        </details>
-        <details class="glass rounded-2xl px-6 py-5">
-          <summary class="flex items-center justify-between gap-4 font-bold">報名後臨時有事無法出席怎麼辦？<i data-lucide="chevron-down" class="chev w-5 h-5 text-[#D4AF37] shrink-0"></i></summary>
-          <p class="mt-4 text-[#9AA3B5] leading-[1.9]">請於開課前寄信至課程小組信箱 <a href="mailto:urcareer101@gmail.com" class="text-[#D4AF37] underline underline-offset-4 break-all">urcareer101@gmail.com</a> 辦理請假，學費可保留，轉至下一梯次使用。由於小班席次有限，保留席次將依下一梯次的名額狀況安排。若希望退費，請參考下方「退費辦法」。</p>
-        </details>
-        <details class="glass rounded-2xl px-6 py-5">
-          <summary class="flex items-center justify-between gap-4 font-bold">退費辦法<i data-lucide="chevron-down" class="chev w-5 h-5 text-[#D4AF37] shrink-0"></i></summary>
-          <div class="mt-4 text-[#9AA3B5] leading-[1.9]">
-            <p>本工作坊為實體課程，小班席次與場地、餐點、教材皆依報名人數預先安排，退費依申請日期計算如下：</p>
-            <ul class="mt-3 flex flex-col gap-2 list-disc pl-5">
-              <li><strong class="text-[#F5EEDC]">開課日 7 天前（含）提出申請：</strong>退還已繳學費 90%，另 10% 為金流及行政作業費用。</li>
-              <li><strong class="text-[#F5EEDC]">開課日前 6 天至前 1 天提出申請：</strong>退還已繳學費 50%；或可選擇不退費，將學費全額保留至下一梯次。</li>
-              <li><strong class="text-[#F5EEDC]">開課當日或未出席：</strong>恕不退費，亦不保留席次。</li>
-              <li><strong class="text-[#F5EEDC]">因不可抗力因素（如天災、政府防疫規定）或主辦單位因故取消課程：</strong>全額退費，或依你的意願保留至下一梯次。</li>
-            </ul>
-            <p class="mt-3">申請方式：請寄信至 <a href="mailto:urcareer101@gmail.com" class="text-[#D4AF37] underline underline-offset-4 break-all">urcareer101@gmail.com</a>，註明姓名、聯絡電話、付款日期及金額。課程小組確認後，將於 14 個工作天內以原付款方式或匯款退還。</p>
-          </div>
-        </details>
-        <details class="glass rounded-2xl px-6 py-5">
-          <summary class="flex items-center justify-between gap-4 font-bold">還沒讀過書，可以直接上課嗎？<i data-lucide="chevron-down" class="chev w-5 h-5 text-[#D4AF37] shrink-0"></i></summary>
-          <p class="mt-4 text-[#9AA3B5] leading-[1.9]">可以。「一般實戰方案」現場還會致贈實體書一本，課後可搭配書籍複習。</p>
-        </details>
-        <details class="glass rounded-2xl px-6 py-5">
-          <summary class="flex items-center justify-between gap-4 font-bold">計算機的數字代表什麼？<i data-lucide="chevron-down" class="chev w-5 h-5 text-[#D4AF37] shrink-0"></i></summary>
-          <p class="mt-4 text-[#9AA3B5] leading-[1.9]">計算機以一年 250 個工作天、每天 8 小時（約 2,000 工時）計算：先以「年薪 ÷ 2,000」換算你一小時的時間價值，再乘上你每週花在「做完就歸零的事」上的時數，以及一年 52 週，估算這些時間一年的價值；延後幾個月開始，就再依月數換算。目的不是談薪水高低，而是讓你看見，時間花在哪裡，會決定它有沒有累積成你的資產。數字僅供自我評估參考。</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ FINAL CTA + FOOTER ============ -->
-  <section class="gutter pb-16">
-    <div class="max-w-6xl mx-auto glass-gold rounded-3xl px-6 py-12 sm:px-12 text-center relative overflow-hidden">
-      <div class="aura w-80 h-80 bg-[#F59E0B]/20 -bottom-32 left-1/2 -translate-x-1/2"></div>
-      <h2 class="relative font-serif font-bold text-[1.05rem] min-[460px]:text-2xl sm:text-3xl leading-snug"><span class="inline-block whitespace-nowrap">你的資歷無法持續為你創造價值，</span><br><span class="gold-text inline-block whitespace-nowrap">你的資產才可以。</span></h2>
-      <p class="relative mt-4 text-[#C9CFDA]"><span class="inline-block whitespace-nowrap">1/16(六) 開課，</span><span class="inline-block whitespace-nowrap">小班席次限定，</span><span class="inline-block whitespace-nowrap">額滿截止報名。</span></p>
-      <a href="#plans" class="relative btn-gold mt-8 rounded-full px-8 py-4 inline-flex items-center gap-2">立即前往方案選購 <i data-lucide="arrow-up" class="w-5 h-5"></i></a>
-    </div>
-  </section>
-
-  <footer class="gutter py-10 border-t border-white/5">
-    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between gap-4 text-sm text-[#6B7385]">
-      <p>© <span id="yr">2026</span> Ginger 林逸蓁 ・ 獨家G.A.M.E.職涯賽局法則™，帶你把資歷變資產. All rights reserved.</p>
-      <p>本頁所有文字、課程架構與教材內容均受著作權保護，未經授權請勿轉載或重製。</p>
-    </div>
-  </footer>
-
-  <!-- Mobile sticky CTA -->
-  <div id="mcta" class="md:hidden fixed left-0 right-0 bottom-0 z-40 border-t border-[#D4AF37]/30 bg-[#0B0F19]/90 backdrop-blur-md" style="padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-top: 10px; padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));">
-    <a href="#plans" class="btn-gold rounded-full py-3 flex items-center justify-center gap-2 text-sm">優惠價 NT$ 6,800 ・ 查看報名方式</a>
-  </div>
-  <div class="md:hidden h-16"></div>
+<!-- 第二區 曲線圖＋三種情境 -->
+<style>
+.bridge{text-align:center;font-size:clamp(19px,4.4vw,24px);font-family:'Noto Serif TC',serif;line-height:1.7}
+.curve{margin:32px auto 0;max-width:600px}
+.curve svg{width:100%;height:auto;display:block}
+.pt{cursor:pointer}
+.pt circle{transition:fill .2s}
+.pt:hover circle,.pt:focus circle{fill:var(--gold)}
+.pt:hover text,.pt:focus text{fill:#0b0b0b}
+.picks{display:flex;flex-direction:column;gap:10px;max-width:520px;margin:24px auto 0}
+.picks a{border:1px solid var(--line);border-radius:999px;padding:12px 20px;color:var(--ink);text-decoration:none;font-size:15px;min-height:44px;transition:border-color .2s,color .2s}
+.picks a:hover{border-color:var(--gold);color:var(--gold)}
+.picks b{color:var(--gold);font-weight:500;margin-right:10px}
+.sc{padding:56px 0 0;display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;align-items:start}
+.sc svg{width:72px;height:72px}
+.sc .tag{font-size:13px;color:var(--gold);margin:0}
+.sc h3{font-size:clamp(20px,4.6vw,25px);margin:2px 0 12px}
+.sc p{margin:0 0 10px}
+.sc .why{color:var(--mute)}
+.sc .day{border-left:2px solid var(--gold);padding-left:14px}
+.sc .lb{display:block;color:var(--gold);font-size:13px;font-weight:500}
+.sc .calc-link{color:var(--gold);font-size:14px;text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+details{margin-top:4px}
+summary{cursor:pointer;color:var(--gold);font-size:15px;list-style:none;min-height:44px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'＋';margin-left:6px}
+details[open] summary::after{content:'－'}
+details p{color:var(--mute);font-size:15px}
+.def{text-align:center;max-width:600px;margin:0 auto}
+.def p{margin:0 0 10px;color:var(--mute)}
+.def .dq{font-family:'Noto Serif TC',serif;font-size:clamp(21px,4.8vw,27px);color:var(--ink);margin-bottom:18px}
+.def .dk{font-family:'Noto Serif TC',serif;font-size:clamp(18px,4.2vw,22px);color:var(--ink);margin-top:18px;line-height:1.7}
+.close{text-align:center;margin-top:64px;font-family:'Noto Serif TC',serif;font-size:clamp(19px,4.4vw,24px);line-height:1.8}
+@media(max-width:560px){.sc{grid-template-columns:minmax(0,1fr)}.sc svg{width:56px;height:56px}}
+</style>
+<section id="stage">
+<div class="wrap">
+<div class="def">
+<p class="dq">什麼是第二價值曲線？</p>
+<p>很多人以為，第二曲線就是轉換跑道或創業。</p>
+<p>但從企業的角度看，第二曲線是在本業最穩的時候，用既有的能力，延伸出新的價值。</p>
+<p class="dk"><span class="k">個人也是：</span><span class="k">把多年的經驗與判斷延伸出去，</span><span class="k g">為自己、也為組織，</span><span class="k g">同步創造新的價值。</span></p>
+</div>
+<h2 style="margin-top:64px">看看你正在<span class="k">哪一個職涯階段</span></h2>
+<p class="sub">點選最像你現在的位置</p>
+<div class="curve">
+<svg viewBox="0 0 360 195" role="img" aria-label="職涯曲線：成長期、高原期、轉折期；第二價值曲線最佳起始點在高原期開頭，最後啟動點在轉折期">
+<line x1="20" y1="8" x2="20" y2="160" stroke="#5A5445"/>
+<line x1="20" y1="160" x2="355" y2="160" stroke="#5A5445"/>
+<text x="25" y="16" fill="#A8A396" font-size="11">價值</text>
+<text x="354" y="176" text-anchor="end" fill="#A8A396" font-size="11">時間</text>
+<line x1="140" y1="20" x2="140" y2="160" stroke="#5A5445" stroke-dasharray="2 4"/>
+<line x1="215" y1="20" x2="215" y2="160" stroke="#5A5445" stroke-dasharray="2 4"/>
+<text x="80" y="186" text-anchor="middle" fill="#A8A396" font-size="12">成長期</text>
+<text x="178" y="186" text-anchor="middle" fill="#A8A396" font-size="12">高原期</text>
+<text x="275" y="186" text-anchor="middle" fill="#A8A396" font-size="12">轉折期</text>
+<path d="M22 150 C 70 150, 85 95, 125 72 C 150 58, 175 44, 200 46 C 230 48, 260 80, 285 118 C 300 138, 325 148, 350 152" fill="none" stroke="#A8893A" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M147 60 C 160 30, 200 12, 352 5" fill="none" stroke="#F0CF6A" stroke-width="2.8" stroke-linecap="round"/>
+<circle cx="147" cy="60" r="4.5" fill="#F0CF6A"/>
+<text x="139" y="43" text-anchor="end" fill="#F0CF6A" font-size="11.5"><tspan x="139">第二價值曲線</tspan><tspan x="139" dy="14">最佳起始點</tspan></text>
+<path d="M269 96 C 318 96, 332 66, 352 24" fill="none" stroke="#F0CF6A" stroke-width="1.4" stroke-dasharray="3 3" opacity="0.8"/>
+<circle cx="269" cy="96" r="4" fill="#F0CF6A"/>
+<text x="262" y="116" text-anchor="end" fill="#F0CF6A" font-size="11" opacity="0.9">最後啟動點</text>
+<a href="#s1" class="pt"><circle cx="99" cy="94" r="11" fill="#0B0B0B" stroke="#D4AF37" stroke-width="2"/><text x="99" y="98.5" text-anchor="middle" fill="#D4AF37" font-size="12">1</text></a>
+<a href="#s2" class="pt"><circle cx="192" cy="46" r="11" fill="#0B0B0B" stroke="#D4AF37" stroke-width="2"/><text x="192" y="50.5" text-anchor="middle" fill="#D4AF37" font-size="12">2</text></a>
+<a href="#s3" class="pt"><circle cx="244" cy="68" r="11" fill="#0B0B0B" stroke="#D4AF37" stroke-width="2"/><text x="244" y="72.5" text-anchor="middle" fill="#D4AF37" font-size="12">3</text></a>
+</svg>
+</div>
+<div class="picks">
+<a href="#s1"><b>1</b>成長中，但不確定選擇是否正確</a>
+<a href="#s2"><b>2</b>已經是天花板，只求穩定</a>
+<a href="#s3"><b>3</b>察覺危機，但沒資源嘗試</a>
 </div>
 
+<div class="sc" id="s1">
+<svg viewBox="0 0 64 64" fill="none" stroke="#D4AF37" stroke-width="1.6" stroke-linecap="round"><path d="M20 46c-3-5-4-10-3-15 2-9 10-14 18-12 7 2 11 8 11 15"/><path d="M25 50c-3-5-4-10-2-15 1-5 6-8 11-7 5 1 7 6 7 10"/><path d="M31 52c-2-5-3-9-2-13 1-3 3-5 6-4 2 1 3 3 3 6"/><path d="M37 50c0-4 0-7-1-10"/><path d="M14 38c-1-9 3-18 12-22 6-3 14-2 19 2"/></svg>
+<div>
+<p class="tag">情境一｜成長期</p>
+<h3>成長中，但不確定選擇是否正確</h3>
+<p>工作還在往上，機會也不少，但每次要做決定，心裡都沒底：這個專案該接嗎？這條路走下去對嗎？</p>
+<p class="why">拿不定主意，往往不是因為機會太多，而是你還沒說清楚，自己真正的差異化價值是什麼。不知道自己強在哪裡，每一個選擇都像在猜。</p>
+<p class="day"><b class="lb">Ginger 怎麼帶</b>使用獨家設計的 AI 對話工具，拆出只有你做得出來的判斷，完成你的差異化定位。之後的每個選擇，都有依據。</p>
+<details><summary>看例子</summary><p>老闆嘴上說好，其他同事馬上就去做，你卻判斷他還有疑慮，先釐清他擔心的事。這種已經成為自然反應的直覺判斷，你自己察覺不到，卻是你最難被取代的價值。</p></details>
+<a class="calc-link" href="#cost" data-s="0">算算這個階段，一年不行動的成本</a>
+</div>
+</div>
+
+<div class="sc" id="s2">
+<svg viewBox="0 0 64 64" fill="none" stroke="#D4AF37" stroke-width="1.6"><rect x="18" y="50" width="28" height="7"/><rect x="18" y="42" width="28" height="7"/><rect x="18" y="34" width="28" height="7"/><rect x="24" y="26" width="28" height="7" stroke-dasharray="3 2"/><rect x="18" y="18" width="28" height="7"/><rect x="18" y="10" width="28" height="7"/></svg>
+<div>
+<p class="tag">情境二｜高原期</p>
+<h3>已經是天花板，只求穩定</h3>
+<p>升遷看得到頭，工作做得很熟，你告訴自己：「這個年紀，穩定就好。」</p>
+<p class="why">天花板看起來是環境的問題，但讓你停下來的，常常是更深一層的信念，例如「求穩比較安全」「我就是這個位置的人」。環境一時改不了，能先動的，是你怎麼看自己。</p>
+<p class="day"><b class="lb">Ginger 怎麼帶</b>從環境、行為、能力，一路往上看到信念、身分與願景，用六個層次找出阻止你成長的那一層。找到那一層，你會打破<span class="k">現在的天花板。</span></p>
+<details><summary>看例子</summary><p>你很清楚部門哪裡可以做得更好，卻不再提案了，因為「提了也不會改變什麼」。卡住你的不是能力，而是那句「再努力也一樣」的信念。</p></details>
+<a class="calc-link" href="#cost" data-s="1">算算這個階段，一年不行動的成本</a>
+</div>
+</div>
+
+<div class="sc" id="s3">
+<svg viewBox="0 0 64 64" fill="none" stroke="#D4AF37" stroke-width="1.6"><circle cx="32" cy="32" r="5"/><circle cx="12" cy="16" r="4"/><circle cx="52" cy="14" r="4"/><circle cx="10" cy="48" r="4"/><circle cx="54" cy="50" r="4"/><path d="M28 28 15 19M36 28l13-11M28 36 13 46"/><path d="M36 36l15 11" stroke-dasharray="3 3"/></svg>
+<div>
+<p class="tag">情境三｜轉折期</p>
+<h3>察覺危機，但沒資源嘗試</h3>
+<p>一想到下一步，第一個念頭是：「我手上好像沒什麼籌碼。」</p>
+<p class="why">過了最佳起始點，不代表來不及，而是到了最後啟動的時候。啟動需要的資源，其實早就在你身邊，只是你沒有辨識出來。</p>
+<p class="day"><b class="lb">Ginger 怎麼帶</b>不只盤整你的籌碼，還會帶你連結其他所需的資源，學會借力使力，<span class="k">不必什麼都從零開始。</span></p>
+<details><summary>看例子</summary><p>你想試一個新方向，第一個念頭是：「我沒有人脈、沒有預算，也沒有名氣。」可是回頭看，這些年找你解決過難題的跨部門主管、合作過的廠商窗口、出了狀況總是先打給你的老客戶，他們早就知道你在哪件事上最可靠。這份信任，就是你的第一筆資本。</p></details>
+<a class="calc-link" href="#cost" data-s="2">算算這個階段，一年不行動的成本</a>
+</div>
+</div>
+
+<p class="close"><span class="k">說清楚價值、</span><span class="k">找到卡住的那一層、</span><span class="k">善用身邊的資源，</span><br><span class="k">就是你</span><span class="k g">第二價值曲線的起點。</span></p>
+</div>
+<div class="cta"><a class="btn" href="#plan">查看工作坊給你的價值</a></div>
+</section>
+
+<!-- 第三區 比較 -->
+<style>
+.cmp{margin-top:44px;display:flex;flex-direction:column;gap:36px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr);gap:18px;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.row h3{font-size:19px}
+.row h3::before,.row .r::before,.row .m::before{display:block;font-size:12px;margin-bottom:4px;font-family:'Noto Sans TC',sans-serif;font-weight:400}
+.row h3::before{content:'大部分的人這樣解';color:var(--mute)}
+.row .r{color:var(--mute);font-size:15px;margin:0}
+.row .r::before{content:'風險';color:#8a7a55}
+.row .m{font-size:15px;margin:0}
+.row .m::before{content:'Ginger 的做法';color:var(--gold)}
+.dish{text-align:center;margin-top:56px;font-family:'Noto Serif TC',serif;font-size:clamp(19px,4.4vw,24px);line-height:1.8}
+@media(max-width:640px){.row{grid-template-columns:minmax(0,1fr);gap:12px}}
+</style>
+<section class="alt">
+<div class="wrap">
+<h2><span class="k">建立第二價值曲線，</span><br><span class="k">你需要的不是更多工具，</span><span class="k g">而是策略。</span></h2>
+<p class="sub">但大部分人怎麼做呢？</p>
+<div class="cmp">
+<div class="row"><h3>問 AI</h3><p class="r">給你通用答案，看不見你沒說出口、或還沒意識到的那一層。</p><p class="m">當天就和獨家設計的 AI 幕僚實際對話，拆解你的判斷，現場產出專屬的差異化策略：適合發揮的場域與情境、在市場上的價值，以及下一步建議。</p></div>
+<div class="row"><h3>再上一門課、<br>考一張證照</h3><p class="r">聽完有感，回去又回到原狀，沒有產生實務上的價值。</p><p class="m">不是聽完就結束。當天動手完成你的定位初稿，帶著 90 天行動計畫回去實作，第 90 天發表你做出來的成果。</p></div>
+<div class="row"><h3>自己摸索</h3><p class="r">自己看自己，難免有盲點。</p><p class="m">在 90 天裡真的做一次，讓同梯夥伴成為你的第一批試用者，邊做邊得到優化的回饋。</p></div>
+</div>
+<p class="dish"><span class="k">說得出一口好菜的人，</span><span class="k">不見得燒得出一桌好菜。</span><br><span class="k">第二價值曲線，</span><span class="k g">是實戰與測試出來的。</span></p>
+</div>
+</section>
+
+<!-- 第四區 Why Ginger -->
+<style>
+.who{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px;align-items:center;margin-top:44px}
+.who img{border-radius:10px}
+.who .t p{margin:0 0 14px}
+.who .t .q{font-family:'Noto Serif TC',serif;font-size:19px;color:var(--gold);line-height:1.6}
+.bridge2{display:flex;align-items:center;justify-content:center;gap:10px;margin:40px 0;flex-wrap:wrap;font-size:15px}
+.bridge2 span{padding:10px 16px;border:1px solid var(--line);border-radius:999px}
+.bridge2 .me{border-color:var(--gold);color:var(--gold)}
+.bridge2 i{color:var(--gold);font-style:normal}
+.cred{list-style:none;padding:0;margin:8px 0 0}
+.cred li{padding:16px 0;border-bottom:1px solid var(--line)}
+.cred b{display:block;font-weight:500;color:var(--gold);font-size:16px}
+.cred span{color:var(--mute);font-size:15px}
+.coach{margin-top:36px;border-radius:10px}
+@media(max-width:480px){.bridge2{gap:6px;font-size:14px}.bridge2 span{padding:8px 12px}}
+@media(max-width:640px){.who{grid-template-columns:minmax(0,1fr)}.who img{max-width:300px;margin:0 auto}}
+</style>
+<section>
+<div class="wrap">
+<h2>為什麼是 Ginger</h2>
+<p class="sub">你的職涯第二價值曲線教練</p>
+<div class="who">
+<img src="ws-ginger.jpg" alt="Ginger 林逸蓁形象照" loading="lazy">
+<div class="t">
+<p class="q">價格越高，對方買的越不是產品，而是：「這個人，懂不懂我？能不能解決我在意的問題？」</p>
+<p>這是高單價成交教會我的事。二十多年來，我每天面對的，正是這樣的人：手上資源很多、隨時可以找別人的決策者。要被他們倚重，靠的不是做得多、說得多，而是在他們開口之前，就理解他們真正擔心什麼。</p>
+<p>後來，我在沒有職稱保護的市場上，用自己的服務一次次驗證這套思考方式。</p>
+<p>現在，我用同樣的方法陪你，把你的經驗，變成你的客戶、你的老闆等關鍵決策者願意倚重的價值。</p>
+</div>
+</div>
+<div class="bridge2"><span>經營層</span><i>⟷</i><span class="me">Ginger 翻譯</span><i>⟷</i><span>工作者</span></div>
+<ul class="cred">
+<li><b>《把資歷變資產》作者，自創 G.A.M.E. 職涯賽局法則</b><span>把零散的經驗系統化，梳理成說得出、用得上的資產</span></li>
+<li><b>20+ 年企業經營層幕僚</b><span>帶你從決策者的角度，綜觀自己真正的價值</span></li>
+<li><b>師承 Dan Lok，高單價成交教練</b><span>用高價值溝通的思考方式，讓你的價值被看見、被倚重</span></li>
+<li><b>15+ 年企業內訓講師（基層主管、中高階主管）</b><span>熟悉主管和資深工作者卡在哪裡，減少你解釋情境的時間成本</span></li>
+<li><b>NLP 專業執行師</b><span>找出卡住你的那一層，讓想要的和做的方向一致</span></li>
+<li><b>GPHR 全球人力資源管理師</b><span>用國際人才發展的框架，理解你的能力在組織裡的潛在路徑，協助你辨識未來的可能性</span></li>
+<li><b>勞動部就業服務乙級技術士</b><span>以職涯發展與勞動法規的框架，給你就業市場的全局觀</span></li>
+<li><b>104 人力銀行 Giver 職涯志工</b><span>協助不同產業的工作者，理解與梳理他們的職涯卡關</span></li>
+</ul>
+<img class="coach" src="ws-coach.jpg" alt="Ginger 在工作坊一對一指導學員" loading="lazy">
+</div>
+<div class="cta"><a class="btn" href="#plan">查看工作坊給你的價值</a></div>
+</section>
+
+<!-- 第五區 學員影片 -->
+<style>
+.vids{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 20px 16px;margin-top:36px;max-width:1000px;margin-inline:auto}
+.vid{flex:0 0 260px;scroll-snap-align:start;border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--ink);background:none;padding:0;font:inherit;text-align:left;cursor:pointer}
+.vid .th{display:block;position:relative;aspect-ratio:16/9;background:#000}.vid .th img{width:100%;height:100%;object-fit:cover;opacity:.85}.vid .th .play{position:absolute;inset:0;margin:auto;background:rgba(0,0,0,.55)}
+.vid .cap2{display:block;padding:12px 14px;font-size:15px}.vid iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+.vid:hover{border-color:var(--gold)}
+.play{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;color:var(--gold);font-size:14px}
+.vid small{color:var(--mute)}
+.note{font-size:13px;color:var(--mute);text-align:center}
+</style>
+<section class="alt">
+<div class="wrap"><h2><span class="k">不同產業，</span><span class="k">同一個起點</span></h2><p class="sub">他們都從原本的經驗出發</p><p class="note" style="margin-top:6px">以下是 Ginger「職涯資產認知課程」的學員分享</p></div>
+<div class="vids" id="vids"></div>
+</section>
+
+<!-- 第六區 方案與價值 -->
+<style>
+.tl{margin:44px 0 0;padding:0;list-style:none;position:relative}
+.tl::before{content:'';position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:var(--line)}
+.tl li{position:relative;padding:0 0 26px 34px}
+.tl li::before{content:'';position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;border:1.5px solid var(--gold);background:var(--bg)}
+.tl b{display:block;color:var(--gold);font-weight:500}
+.tl span{color:var(--mute);font-size:15px}
+.bars{margin-top:44px}
+.bar{margin-bottom:18px}
+.bar .l{display:flex;justify-content:space-between;font-size:15px;gap:12px}
+.bar .l small{display:block;color:var(--mute);font-size:13px}
+.bar .f{height:8px;background:var(--line);border-radius:4px;margin-top:6px;overflow:hidden}
+.bar .f i{display:block;height:100%;background:var(--gold)}
+.total{text-align:center;margin-top:28px;font-size:18px}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:40px}
+.pc{border:1px solid var(--line);border-radius:14px;padding:28px 22px;text-align:center}
+.pc.hl{border-color:var(--gold)}
+.pc h3{font-size:19px}
+.pc .n{font-size:34px;color:var(--gold);font-family:'Noto Serif TC',serif;margin:10px 0}
+.pc .mini{font-size:13px;color:var(--gold);margin:0 0 4px}
+.inc{list-style:none;padding:0;margin:6px 0 22px;text-align:left;font-size:15px}.inc li{padding:6px 0 6px 22px;position:relative;border-bottom:1px solid var(--line)}.inc li::before{content:'✓';position:absolute;left:0;color:var(--gold)}
+.pc .btn{width:100%}.tip{font-size:13px;color:var(--mute);margin:8px 0 0}
+.pr{display:flex;gap:8px;margin-top:12px}.pr input{flex:1;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:#0b0b0b;color:var(--ink);min-height:44px}.pr .btn{width:auto;padding:10px 18px}
+#promoPay{margin-top:10px}
+.bookfirst{margin-top:48px;text-align:center;border-top:1px solid var(--line);padding-top:36px}.bookfirst h3{font-size:20px}.bl{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px}.bl .btn{padding:10px 18px;font-size:15px}
+
+.info{margin-top:40px;font-size:15px}
+.info p{margin:0 0 10px}
+.info b{color:var(--gold);font-weight:500;margin-right:8px}
+.gal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:40px}
+.gal img{border-radius:8px;width:100%;object-fit:cover}
+.gal .w{aspect-ratio:3/2}
+.gal .tall{grid-row:span 2;height:100%}
+.gal .full{grid-column:span 2}
+@media(max-width:560px){.price{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="plan">
+<div class="wrap">
+<h2><span class="k">這一天，</span><span class="k">為你的第二價值曲線</span><span class="k">打好地基</span></h2>
+<ol class="tl">
+<li><b>上午｜說清楚自己的價值</b><span>用 AI 幕僚拆出只有你做得出來的判斷，完成差異化定位初稿</span></li>
+<li><b>下午前段｜內外在對齊</b><span>用六個層次，找出阻止你成長的那一層</span></li>
+<li><b>下午後段｜盤點信用資產</b><span>盤整你的籌碼，連結你需要的資源，學會借力使力</span></li>
+<li><b>第 90 天｜成果發表會</b><span>帶著 90 天行動計畫實作，回來發表你做出來的成果</span></li>
+</ol>
+
+<div class="bars" id="bars"></div>
+<p class="total">合計總價值 <span class="g" style="font-size:24px">超過 NT$13,900</span><br><span class="mute" style="font-size:14px">一般方案 NT$14,071；讀者方案 NT$13,951</span></p>
+
+<div class="price" id="plans">
+<div class="pc hl">
+<p class="mini">新書讀者・合作夥伴限定</p>
+<h3>優惠報名方案</h3>
+<div class="n"><s class="mute" style="font-size:18px">NT$8,800</s> NT$6,800</div>
+<ul class="inc"><li>全日 8 小時工作坊實戰</li><li>課後一對一面談 45 分鐘</li><li>專屬實作講義＋全套模板＋AI 提詞包</li><li>差異化價值幕僚 3 個月免費使用</li><li>第 90 天成果發表會</li><li>精緻午餐＋茶水點心</li><li class="g">讀者專屬：資產升級共學群入群面談資格（通過後前 90 天免費）</li></ul>
+<a class="btn fill" href="https://p.ecpay.com.tw/5096DC6">我是新書讀者</a>
+<p class="tip">開課當天，帶來你的書</p>
+<button type="button" class="btn" id="promoToggle" aria-expanded="false" aria-controls="promoBox" style="margin-top:6px">我有優惠碼</button>
+<div id="promoBox" hidden>
+<div class="pr"><input id="promoInput" type="text" autocomplete="off" placeholder="請輸入優惠碼" aria-label="優惠碼"><button type="button" class="btn" id="promoApply">套用</button></div>
+<p id="promoMsg" class="tip" role="status"></p>
+<a id="promoPay" class="btn fill" href="#" hidden>以優惠價報名</a>
+</div>
+<p class="tip">讀者優惠與優惠碼擇一使用，不可併用</p>
+</div>
+<div class="pc">
+<p class="mini">快速入場</p>
+<h3>一般實戰方案</h3>
+<div class="n">NT$8,800</div>
+<ul class="inc"><li>全日 8 小時工作坊實戰</li><li>課後一對一面談 45 分鐘</li><li>專屬實作講義＋全套模板＋AI 提詞包</li><li>差異化價值幕僚 3 個月免費使用</li><li>第 90 天成果發表會</li><li>精緻午餐＋茶水點心</li><li class="g">現場致贈《把資歷變資產》實體書一本</li></ul>
+<a class="btn" href="https://p.ecpay.com.tw/6802199">直接預約席次</a>
+</div>
+</div>
+<p class="tip" style="text-align:center;margin-top:16px">付款透過綠界科技 ECPay 安全金流處理</p>
+
+<div class="bookfirst">
+<h3>還沒準備好報名？先從書開始</h3>
+<p class="mute">先透過《把資歷變資產》建立 G.A.M.E. 職涯資產底層思維。</p>
+<div class="bl"><a class="btn" href="https://p.ecpay.com.tw/FDA7322">訂購作者親簽版</a><a class="btn" href="https://www.books.com.tw/products/0011062930">博客來</a><a class="btn" href="https://www.eslite.com/product/10012013192683223251008">誠品線上</a><a class="btn" href="https://www.momoshop.com.tw/product/15681273">MOMO 購物網</a></div>
+<p class="tip">親簽版由 Ginger 親自包裝、寫上祝福，價格已含運費。</p>
+</div>
+
+<div class="info">
+<p><b>時間</b>2027 年 1 月 16 日（六）09:00–17:00，含午餐與茶點</p>
+<p><b>地點</b>台北市中山區南京東路二段 138 巷 17 號（捷運松江南京站 4、5 號出口）</p>
+<p><b>名額</b>小班制，額滿截止</p>
+<p><b>適合</b>工作 8 年以上，已經累積一定資歷的主管與資深專業工作者</p>
+</div>
+
+<div class="gal">
+<img class="w" src="ws-notes.jpg" alt="學員專注做筆記" loading="lazy">
+<img class="tall" src="ws-banner.jpg" alt="工作坊易拉展架" loading="lazy">
+<img class="w" src="ws-hands.jpg" alt="學員舉手互動" loading="lazy">
+<img class="full" src="ws-talk2.jpg" alt="Ginger 講解投影片" loading="lazy">
+</div>
+</div>
+</section>
+
+<!-- 第七區 等待的成本 -->
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:32px}
+.tabs button{border:1px solid var(--line);background:none;color:var(--ink);border-radius:999px;padding:10px 16px;font:inherit;font-size:15px;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.calc{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.calc label{font-size:15px;color:var(--mute);display:block}
+.calc input{width:100%;margin-top:6px;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:#0b0b0b;color:var(--ink);min-height:44px}
+.calc input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.calc small{display:block;margin-top:6px;font-size:13px;color:var(--mute)}
+.ex{margin-top:14px;font-size:14px;color:var(--mute);border-left:2px solid var(--line);padding-left:12px}
+.out{margin-top:32px;text-align:center}
+.out .big{font-size:clamp(34px,8vw,48px);color:var(--gold);font-family:'Noto Serif TC',serif;line-height:1.2}
+.out p{margin:6px 0;color:var(--mute)}
+@media(max-width:480px){.calc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="cost" class="alt">
+<div class="wrap">
+<h2 style="font-size:clamp(30px,7vw,44px)">你的下一步</h2>
+<p class="sub"><span class="k">累積把資歷變資產的<span class="g">第二價值曲線</span>？</span><span class="k">繼續把主動權交給環境？</span></p>
+<div class="tabs" id="tabs"></div>
+<div class="calc">
+<label for="pay">你的月薪（NT$）<input id="pay" type="number" inputmode="numeric" value="60000" min="0" step="1000"><small id="hr"></small></label>
+<label for="hrs">每週平均花在「做完並沒有累積」的事（小時）<input id="hrs" type="number" inputmode="numeric" min="0" max="80"></label>
+</div>
+<p class="ex" id="ex"></p>
+<div class="out">
+<p id="olab"></p>
+<div class="big" id="yr"></div>
+<p id="wk"></p>
+</div>
+</div>
+<div class="cta"><a class="btn fill" href="#plan">查看工作坊給你的價值</a></div>
+</section>
+
+<!-- FAQ -->
+<style>
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{color:var(--ink);font-size:16px;justify-content:space-between}
+.faq summary::after{color:var(--gold)}
+.faq details p{margin:0 0 14px}
+footer{text-align:center;padding:40px 20px;color:var(--mute);font-size:13px}
+</style>
+<section class="faq">
+<div class="wrap">
+<h2>常見問題</h2>
+<div style="margin-top:32px">
+<details><summary>讀者優惠要準備什麼？</summary><p>以新書讀者身分完成「優惠報名方案」付款後，請於開課當天，帶來你的《把資歷變資產》。</p></details>
+<details><summary>優惠碼要去哪裡取得？</summary><p>優惠碼由 Ginger 的合作夥伴（例如合作節目、社群或講座主辦單位）提供，部分優惠碼設有使用期限。在「優惠報名方案」點選「我有優惠碼」並輸入即可。讀者優惠與優惠碼擇一使用，不可併用。</p></details>
+<details><summary>還沒讀過書，可以直接上課嗎？</summary><p>可以。「一般實戰方案」現場會致贈實體書一本，課後可搭配書籍複習。</p></details>
+<details><summary>「資產升級共學群」是什麼？</summary><p>這是給完課學員的延伸學習社群。以新書讀者身分報名的學員，完課後可申請入群面談，通過後加入，前 90 天免費：與同路夥伴交流、學習建立關係，在安全的環境中練習分享與發表，並可不限次數觀看群內的資產累積課程與資源。</p></details>
+<details><summary>課後還有什麼支持？</summary><p>每位學員都有 45 分鐘一對一面談、差異化價值幕僚 3 個月免費使用，以及第 90 天的成果發表會。</p></details>
+<details><summary>報名後臨時有事無法出席怎麼辦？</summary><p>請於開課前寄信至課程小組信箱 urcareer101@gmail.com 辦理請假，學費可保留，轉至下一梯次使用。由於小班席次有限，保留席次將依下一梯次的名額狀況安排。若希望退費，請參考下方「退費辦法」。</p></details>
+<details><summary>退費辦法</summary><p>本工作坊為實體課程，席次與場地、餐點、教材皆依報名人數預先安排，退費依申請日期計算：開課日 7 天前（含）提出申請，退還已繳學費 90%，另 10% 為金流及行政作業費用；開課日前 6 天至前 1 天提出申請，退還已繳學費 50%，或可選擇不退費，將學費全額保留至下一梯次；開課當日或未出席，恕不退費，亦不保留席次；因不可抗力因素（如天災、政府防疫規定）或主辦單位因故取消課程，全額退費，或依你的意願保留至下一梯次。</p><p>申請方式：請寄信至 urcareer101@gmail.com，註明姓名、聯絡電話、付款日期及金額。課程小組確認後，將於 14 個工作天內以原付款方式或匯款退還。</p></details>
+<details><summary>計算機的數字代表什麼？</summary><p>以一年約 2,000 工時計算：先以「月薪 × 12 ÷ 2,000」換算你一小時的時間價值，再乘上你每週花在「做完並沒有累積」的事上的時數，以及一年 52 週。目的不是談薪水高低，而是讓你看見，時間花在哪裡，會決定它有沒有累積成你的資產。數字僅供自我評估參考。</p></details>
+</div>
+</div>
+</section>
+<footer>職感菁英學院｜LINE 官方帳號 @elites888<br>© 2026 Ginger 林逸蓁・獨家 G.A.M.E. 職涯賽局法則™，帶你把資歷變資產。<br>本頁所有文字、課程架構與教材內容均受著作權保護，未經授權請勿轉載或重製。</footer>
+
 <script>
-  /* ================================================================
-     優惠碼設定（之後新增合作夥伴，只要在這裡複製一段修改即可）
-     - codes   ：可接受的優惠碼（英文不分大小寫）
-     - partner ：合作夥伴名稱（顯示在頁面上）
-     - price   ：優惠價
-     - perk    ：額外贈品說明（不需要就留空 ''）
-     - expires ：截止時間（台灣時間），沒有期限就留空 ''
-     - payUrl  ：這組優惠碼專用的綠界付款連結
-     ================================================================ */
-  var PROMO_CODES = [
-    {
-      codes: ['JIEKOU', '解扣'],
-      partner: '人生解扣方程式',
-      price: 6800,
-      perk: '工作坊當天加贈《把資歷變資產》新書＋親筆祝福',
-      expires: '',   // 不設截止日就留空；需要時填例如 '2027-03-31T23:59:59+08:00'
-      payUrl: 'https://p.ecpay.com.tw/1F2B9F2'
-    }
-  ];
-</script>
-<script src="https://unpkg.com/lucide@0.454.0/dist/umd/lucide.min.js"></script>
-<script>
-  (function () {
-    try { if (window.lucide) lucide.createIcons(); } catch (e) {}
-    document.getElementById('yr').textContent = new Date().getFullYear();
+{
+const V=[['0EcuDlhpc8I','外商'],['-dSXpSFXbhM','醫療業'],['rmDhsEpZLg8','創業籌備'],['7pyArtVvUYE','金融業'],['SCFwcpIbST8','半導體業'],['HJIODIJPXx4','電子零組件業'],['twC9rrpAoKw','航太業']];
+const vb=document.getElementById('vids');vb.innerHTML=V.map(([id,t])=>`<button type="button" class="vid" data-id="${id}" aria-label="播放${t}學員分享影片"><span class="th"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy"><span class="play">▶</span></span><span class="cap2">${t}學員</span></button>`).join('');
+vb.addEventListener('click',e=>{const b=e.target.closest('.vid');if(!b||b.querySelector('iframe'))return;const th=b.querySelector('.th');const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label');th.replaceWith(f);});
 
-    var fmt = function (n) { return Math.round(n).toLocaleString('zh-TW'); };
-    var HOURS_YEAR = 2000, HOURS_MONTH = HOURS_YEAR / 12;
-    var lossEl = document.getElementById('loss');
-    var lossWrap = document.getElementById('lossWrap');
-    var salary = document.getElementById('salary');
-    var idealR = document.getElementById('ideal');
-    var idealN = document.getElementById('idealN');
-    var unit = 'month';
-    var months = 12, never = false;
-    var idealTouched = false;
-    var lastLoss = null;
+const B=[['一日實戰工作坊','',8800],['課後一對一諮詢 45 分鐘','',3600],['差異化價值幕僚 3 個月','每月訂閱 NT$397',1191],['《把資歷變資產》實體書','一般方案現場致贈',480],['資產升級共學群 90 天','讀者方案專屬，完課後經入群面談加入｜每月 NT$120',360],['第 90 天成果發表會','',0]];
+document.getElementById('bars').innerHTML=B.map(([n,s,v])=>`<div class="bar"><div class="l"><span>${n}${s?`<small>${s}</small>`:''}</span><span class="g">${v?'NT$'+v.toLocaleString():'加贈'}</span></div><div class="f"><i style="width:${v?Math.max(4,v/88):4}%"></i></div></div>`).join('');
 
-    function paint(r) {
-      var p = (r.value - r.min) / (r.max - r.min) * 100;
-      r.style.setProperty('--p', p + '%');
-    }
-    function paintUnits() {
-      document.querySelectorAll('.unitBtn').forEach(function (b) {
-        var on = b.getAttribute('data-unit') === unit;
-        b.classList.toggle('btn-gold', on);
-        b.style.color = on ? '' : '#9AA3B5';
-        b.setAttribute('aria-pressed', String(on));
-      });
-      document.getElementById('salaryHint').textContent = unit === 'month'
-        ? '以月薪 × 12 個月換算；有年終獎金的話，切換成「年薪」填總額更準確'
-        : '請填全年總收入（含年終獎金）';
-    }
-    function paintStart() {
-      document.querySelectorAll('.startBtn').forEach(function (b) {
-        var on = +b.getAttribute('data-m') === months && (!!b.getAttribute('data-never')) === never;
-        b.classList.toggle('btn-gold', on);
-        b.style.color = on ? '' : '#C9CFDA';
-        b.setAttribute('aria-pressed', String(on));
-      });
-    }
-    function segN(t) { return '<span class="inline-block whitespace-nowrap">' + t + '</span>'; }
-    function seg(t) { return '<span class="inline-block whitespace-nowrap mr-1">' + t + '</span>'; }
-    function fitLoss() {
-      var size = window.innerWidth >= 1024 ? 76 : window.innerWidth >= 640 ? 68 : 56;
-      lossWrap.style.fontSize = size + 'px';
-      while (lossWrap.scrollWidth > lossWrap.clientWidth + 1 && size > 28) {
-        size -= 2; lossWrap.style.fontSize = size + 'px';
-      }
-    }
-    window.addEventListener('resize', fitLoss);
-    function span(m) {
-      if (m % 12 === 0) return (m / 12) + ' 年';
-      if (m === 6) return '半年';
-      return m + ' 個月';
-    }
+const S=[
+{t:'1 成長期',h:5,lab:'方向不清楚，一年花在「沒有累積」的事',ex:'例如：什麼都接的專案、別人也做得來的例行報表、開完沒有結論的會議。'},
+{t:'2 高原期',h:8,lab:'停在原地，一年花在「沒有累積」的事',ex:'例如：閉著眼睛也會做的例行公事、一再回答同樣的問題、被動等待指派的工作。'},
+{t:'3 轉折期',h:4,lab:'一直在準備，一年花在「沒有累積」的事',ex:'例如：收藏了很多課程卻沒開始、反覆比較別人走的路、想了很久卻沒有行動的計畫。'}];
+const tabs=document.getElementById('tabs'),pay=document.getElementById('pay'),hrs=document.getElementById('hrs');
+let cur=0;
+tabs.innerHTML=S.map((s,i)=>`<button type="button" data-i="${i}">${s.t}</button>`).join('');
+function setS(i){cur=i;[...tabs.children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));hrs.value=S[i].h;document.getElementById('ex').textContent=S[i].ex;document.getElementById('olab').textContent=S[i].lab;calc();}
+function calc(){const h=Math.round((+pay.value||0)*12/2000);const w=h*(+hrs.value||0);document.getElementById('hr').textContent='換算時薪約 NT$'+h.toLocaleString()+'（一年約 2,000 工時計）';document.getElementById('yr').textContent='NT$'+(w*52).toLocaleString();document.getElementById('wk').textContent='相當於每週 NT$'+w.toLocaleString()+'，一年 52 週';}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setS(+b.dataset.i);});
+document.querySelectorAll('.calc-link').forEach(a=>a.addEventListener('click',()=>setS(+a.dataset.s)));
+pay.addEventListener('input',calc);hrs.addEventListener('input',calc);
+setS(0);
 
-    function calc() {
-      var v = Math.max(0, parseFloat(salary.value) || 0);
-      var annual = unit === 'month' ? v * 12 : v;
-      var cur = annual / HOURS_YEAR;
-
-      var hrs = +idealR.value;
-      var gap = cur * hrs;
-      var perYear = gap * 52;
-      var loss = perYear / 12 * months;
-
-      document.getElementById('curHr').textContent = fmt(cur);
-      document.getElementById('gap').textContent = fmt(gap);
-      lossEl.textContent = fmt(loss);
-
-      var label = document.getElementById('lossLabel');
-      var note = document.getElementById('lossNote');
-      var formula = document.getElementById('formula');
-      if (months === 0) {
-        label.textContent = '現在開始，你不必付出這筆代價';
-        note.innerHTML = segN('最划算的開始時間，') + segN('永遠是現在。');
-        formula.innerHTML = seg('每多等 1 年，') + seg('就流失 NT$ ' + fmt(perYear) + ' 的時間價值');
-      } else {
-        label.textContent = never ? '如果 3 年都沒開始，你沒意識到的損失' : (months === 6 ? '晚半年開始，你沒意識到的損失' : '晚 ' + span(months) + '開始，你沒意識到的損失');
-        note.innerHTML = segN('這些時間不會出現在你的存摺上，') + '<br>' + segN('也沒有累積成你的資產。');
-        formula.innerHTML = seg('公式：時薪 ' + fmt(cur)) + seg('× 每週 ' + hrs + ' 小時') + seg('× 52 週 ＝ 每年 NT$ ' + fmt(perYear) + '，') + seg('再 × ' + (months / 12).toFixed(months % 12 ? 1 : 0) + ' 年');
-      }
-
-      fitLoss();
-      if (lastLoss !== null && lastLoss !== loss) {
-        lossWrap.classList.remove('bump'); void lossWrap.offsetWidth; lossWrap.classList.add('bump');
-      }
-      lastLoss = loss;
-    }
-
-    idealN.value = idealR.value; paint(idealR);
-    idealR.addEventListener('input', function () { idealN.value = idealR.value; paint(idealR); calc(); });
-    idealN.addEventListener('input', function () {
-      var v = parseFloat(idealN.value);
-      if (isNaN(v)) return;
-      idealTouched = true;
-      idealR.value = Math.min(+idealR.max, Math.max(+idealR.min, v)); paint(idealR); calc();
-    });
-    idealN.addEventListener('change', function () { idealN.value = idealR.value; });
-
-    salary.addEventListener('input', calc);
-    document.querySelectorAll('.unitBtn').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var next = b.getAttribute('data-unit');
-        if (next === unit) return;
-        var v = parseFloat(salary.value) || 0;
-        salary.value = next === 'year' ? Math.round(v * 12) : Math.round(v / 12);
-        salary.step = next === 'year' ? 10000 : 1000;
-        unit = next; paintUnits(); calc();
-      });
-    });
-    document.querySelectorAll('.startBtn').forEach(function (b) {
-      b.addEventListener('click', function () {
-        months = +b.getAttribute('data-m'); never = !!b.getAttribute('data-never');
-        paintStart(); calc();
-      });
-    });
-    paintUnits(); paintStart();
-    calc();
-
-    /* ---------- 學員影片：點擊才載入 ---------- */
-    document.querySelectorAll('.yt').forEach(function (b) {
-      b.addEventListener('click', function () {
-        var f = document.createElement('iframe');
-        f.src = 'https://www.youtube-nocookie.com/embed/' + b.getAttribute('data-id') + '?autoplay=1&rel=0';
-        f.title = b.getAttribute('aria-label');
-        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-        f.allowFullscreen = true;
-        f.className = 'absolute inset-0 w-full h-full';
-        var box = document.createElement('div');
-        box.className = 'rounded-2xl overflow-hidden relative w-full aspect-video border border-[#D4AF37]/40';
-        box.appendChild(f);
-        b.replaceWith(box);
-      });
-    });
-
-    /* ---------- 優惠碼 ---------- */
-    var box = document.getElementById('promoBox');
-    var toggle = document.getElementById('promoToggle');
-    var input = document.getElementById('promoInput');
-    var msg = document.getElementById('promoMsg');
-    var pay = document.getElementById('promoPay');
-    function norm(v) { return String(v || '').replace(/\s+/g, '').toUpperCase(); }
-    function find(code) {
-      var c = norm(code);
-      for (var i = 0; i < PROMO_CODES.length; i++) {
-        for (var j = 0; j < PROMO_CODES[i].codes.length; j++) {
-          if (norm(PROMO_CODES[i].codes[j]) === c) return PROMO_CODES[i];
-        }
-      }
-      return null;
-    }
-    function openBox() { box.classList.remove('hidden'); toggle.setAttribute('aria-expanded', 'true'); }
-    function setMsg(text, ok) { msg.textContent = text; msg.style.color = ok ? '#F5EEDC' : '#F59E0B'; }
-    function apply(code, quiet) {
-      pay.classList.add('hidden');
-      if (!norm(code)) { if (!quiet) setMsg('請先輸入優惠碼。', false); return null; }
-      var p = find(code);
-      if (!p) { if (!quiet) setMsg('查無此優惠碼，請確認後再試一次。', false); return null; }
-      if (p.expires && new Date() > new Date(p.expires)) {
-        if (!quiet) setMsg('這組優惠碼已於 ' + p.expires.slice(5, 10).replace('-', '/') + ' 截止，歡迎選擇其他方案。', false);
-        return null;
-      }
-      if (!/^https:\/\/p\.ecpay\.com\.tw\/[A-Za-z0-9]+$/.test(p.payUrl)) {
-        setMsg('優惠碼有效！報名連結準備中，請加 LINE 官方帳號 @elites888 告知優惠碼，我們協助你報名。', true);
-        return p;
-      }
-      var line = '✓ ' + p.partner + ' 專屬優惠：NT$ ' + p.price.toLocaleString('zh-TW');
-      if (p.perk) line += '，' + p.perk;
-      setMsg(line + (p.expires ? '（' + p.expires.slice(5, 10).replace('-', '/') + ' 前有效）' : ''), true);
-      pay.href = p.payUrl;
-      pay.classList.remove('hidden');
-      return p;
-    }
-    toggle.addEventListener('click', function () {
-      var open = box.classList.contains('hidden');
-      box.classList.toggle('hidden', !open);
-      toggle.setAttribute('aria-expanded', String(open));
-      if (open) input.focus();
-    });
-    document.getElementById('promoApply').addEventListener('click', function () { apply(input.value); });
-    input.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); apply(input.value); } });
-
-    /* 網址帶 ?code=XXX 時：自動填入、顯示橫幅（觀眾仍會先看完整頁面） */
-    try {
-      var urlCode = new URLSearchParams(location.search).get('code');
-      if (urlCode) {
-        input.value = urlCode;
-        openBox();
-        var hit = apply(urlCode, true);
-        if (hit) {
-          document.getElementById('promoBannerText').textContent = '🎁 ' + hit.partner + ' 專屬優惠已為你保留：NT$ ' + hit.price.toLocaleString('zh-TW') + (hit.perk ? '，' + hit.perk : '');
-          document.getElementById('promoBanner').classList.remove('hidden');
-        }
-      }
-    } catch (e) {}
-  })();
+const PROMO_CODES=[{codes:['JIEKOU','解扣'],partner:'人生解扣方程式',price:6800,perk:'工作坊當天加贈《把資歷變資產》新書＋親筆祝福',expires:'',payUrl:'https://p.ecpay.com.tw/1F2B9F2'}];
+const pBox=document.getElementById('promoBox'),pTog=document.getElementById('promoToggle'),pIn=document.getElementById('promoInput'),pMsg=document.getElementById('promoMsg'),pPay=document.getElementById('promoPay');
+const norm=v=>String(v||'').replace(/\s+/g,'').toUpperCase();
+const findP=c=>PROMO_CODES.find(p=>p.codes.some(x=>norm(x)===norm(c)));
+function applyP(code,quiet){pPay.hidden=true;if(!norm(code)){if(!quiet)pMsg.textContent='請先輸入優惠碼。';return null;}const p=findP(code);if(!p){if(!quiet)pMsg.textContent='查無此優惠碼，請確認後再試一次。';return null;}if(p.expires&&new Date()>new Date(p.expires)){if(!quiet)pMsg.textContent='這組優惠碼已截止，歡迎選擇其他方案。';return null;}pMsg.textContent='✓ '+p.partner+' 專屬優惠：NT$'+p.price.toLocaleString()+(p.perk?'，'+p.perk:'');pPay.href=p.payUrl;pPay.hidden=false;return p;}
+pTog.addEventListener('click',()=>{const o=pBox.hidden;pBox.hidden=!o;pTog.setAttribute('aria-expanded',String(o));if(o)pIn.focus();});
+document.getElementById('promoApply').addEventListener('click',()=>applyP(pIn.value));
+pIn.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyP(pIn.value);}});
+try{const uc=new URLSearchParams(location.search).get('code');if(uc){pIn.value=uc;pBox.hidden=false;pTog.setAttribute('aria-expanded','true');const h=applyP(uc,true);if(h){document.getElementById('promoBannerText').textContent=h.partner+' 專屬優惠已為你保留：NT$'+h.price.toLocaleString()+(h.perk?'，'+h.perk:'');document.getElementById('promoBanner').hidden=false;}}}catch(e){}
+}
 </script>
 </body>
 </html>
