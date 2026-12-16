@@ -444,7 +444,7 @@ document.querySelectorAll('.calc-link').forEach(a=>a.addEventListener('click',()
 pay.addEventListener('input',calc);hrs.addEventListener('input',calc);
 setS(0);
 
-const PROMO_CODES=[{codes:['JIEKOU','解扣'],partner:'人生解扣方程式',price:6800,perk:'工作坊當天加贈《把資歷變資產》新書＋親筆祝福',expires:'',payUrl:'https://p.ecpay.com.tw/1F2B9F2'}];
+const PROMO_CODES=[{codes:['JIEKOU','解扣'],partner:'人生解扣方程式',price:6800,perk:'工作坊當天加贈《把資歷變資產》新書＋親筆祝福',expires:'',payUrl:'https://p.ecpay.com.tw/1F2B9F2'},{codes:['MARK-ISMART','MARKISMART'],partner:'iSmart 業務夥伴',price:6800,perk:'加贈《把資歷變資產》親簽書＋業務夥伴專屬 60 分鐘線上小講堂：Dan Lok 高單價成交重點課程中文版（原課程價值 US$5,000），由 Ginger 親自講解，直播席次＋三個月不限次回放',short:'加贈親簽書＋業務夥伴專屬線上小講堂',expires:'2026-12-31T23:59:59+08:00',payUrl:'https://p.ecpay.com.tw/1F2B9F2'}];
 const pBox=document.getElementById('promoBox'),pTog=document.getElementById('promoToggle'),pIn=document.getElementById('promoInput'),pMsg=document.getElementById('promoMsg'),pPay=document.getElementById('promoPay');
 const norm=v=>String(v||'').replace(/\s+/g,'').toUpperCase();
 const findP=c=>PROMO_CODES.find(p=>p.codes.some(x=>norm(x)===norm(c)));
@@ -452,7 +452,7 @@ function applyP(code,quiet){pPay.hidden=true;if(!norm(code)){if(!quiet)pMsg.text
 pTog.addEventListener('click',()=>{const o=pBox.hidden;pBox.hidden=!o;pTog.setAttribute('aria-expanded',String(o));if(o)pIn.focus();});
 document.getElementById('promoApply').addEventListener('click',()=>applyP(pIn.value));
 pIn.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();applyP(pIn.value);}});
-try{const uc=new URLSearchParams(location.search).get('code');if(uc){pIn.value=uc;pBox.hidden=false;pTog.setAttribute('aria-expanded','true');const h=applyP(uc,true);if(h){document.getElementById('promoBannerText').textContent=h.partner+' 專屬優惠已為你保留：NT$'+h.price.toLocaleString()+(h.perk?'，'+h.perk:'');document.getElementById('promoBanner').hidden=false;}}}catch(e){}
+try{const uc=new URLSearchParams(location.search).get('code');if(uc){pIn.value=uc;pBox.hidden=false;pTog.setAttribute('aria-expanded','true');const h=applyP(uc,true);if(h){document.getElementById('promoBannerText').textContent=h.partner+' 專屬優惠已為你保留：NT$'+h.price.toLocaleString()+((h.short||h.perk)?'，'+(h.short||h.perk):'');document.getElementById('promoBanner').hidden=false;}}}catch(e){}
 }
 </script>
 </body>
